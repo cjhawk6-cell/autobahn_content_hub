@@ -1,305 +1,85 @@
 {
-  "generated_at": "2026-12-03T14:10:35.404223+00:00",
+  "generated_at": "2026-12-04T20:10:47.530089+00:00",
   "chapters": [
     {
       "chapter": 1,
       "title": "Lead Like Lives Depend On It",
       "sub": "Leadership & Scaling",
       "authors": "Katherine Slain",
-      "articles": [
-        {
-          "title": "What Executives Need to Understand Before Scaling AI Across the Organization - Stanford Graduate School of Business",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVhzWHYzT1VheXhTVGVNSHgtQlFMMHFPZHFoUmxYQTJ2SllrZG91d2trSW1UTHdBdmlhNVB6Q2FZeDVUSnRkWm1qaFRaN3ZDR2JvXzdtbkkwVF9rbXBwZ3QtWFp3ME92aXVESVRrY1RVUF9HWnp0ZUNJYktpN180aGx2OURxdm4wc0Z6UU1CeFdhVTFrLTloQ05wLWgwVThrNjZkZXBIMWNHcUkzc2tv?oc=5",
-          "source": "Stanford Graduate School of Business",
-          "snippet": "What Executives Need to Understand Before Scaling AI Across the Organization&nbsp;&nbsp;Stanford Graduate School of Business",
-          "pub_date": "Tue, 04 Aug 2026 17:23:25 GMT"
-        },
-        {
-          "title": "HubSpot Appoints Co-Founder Brian Halligan as Chief Executive Officer - https://hrtoday.in/",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOVlxYW1jNzEyelhBZ2hMRXpuT0Fndi1RdlhDZGRGQjV3Qk1ldDVXNzZQRGc5Zld3dEFwMDJHdFhGTDQ2RWZvcGdJNlU0Q2d0Ny0tcml4NWxyY2wxVWgtb2V3LXlWYThkYXY1XzE0Rm03VllLUWc1dElaNGE0TFpOWmRwZEZBQklIalBfX0d5Z0R1eGs?oc=5",
-          "source": "https://hrtoday.in/",
-          "snippet": "HubSpot Appoints Co-Founder Brian Halligan as Chief Executive Officer&nbsp;&nbsp;https://hrtoday.in/",
-          "pub_date": "Fri, 13 Nov 2026 20:40:55 GMT"
-        },
-        {
-          "title": "Alpha Compute Strengthens Executive Team To Scale Global Infrastructure Business - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDJTYWxBenpYdng5X1liMVlMbGhHNmxLYXAxUGhMNEpyWkVwU3pvX2V3aUhXbVZMYXRCV2FGMDVHVFhOdUlMdXMtRVIzMUcxQ3VkTlQxSmlpVlBGZEtYcU1hZ2pLMW05SGxLZ0ZaN09mVFJlNTczRGlOc0dVdW53eEMxdHMzQlZqQjh2elI4ZU1pNFhleTNhZDF4STlqU0I5RDVVT3UyZw?oc=5",
-          "source": "Yahoo Finance",
-          "snippet": "Alpha Compute Strengthens Executive Team To Scale Global Infrastructure Business&nbsp;&nbsp;Yahoo Finance",
-          "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 2,
       "title": "Maximize Your Multiple to Achieve Your Exit",
       "sub": "M&A & Business Valuation",
       "authors": "Paul Belair & George Hohman",
-      "articles": [
-        {
-          "title": "From exit strategy to impact strategy: How entrepreneurs are rethinking philanthropy - Crain's New York",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcHlfWjlleElKSWFjLXkzOHFYRUVrS0RMdlZOUXZhX05vRlRWRDRGTEI3RG9fVzY1UDNUcWdHLWVJV25iTDg5cUh5TlQzbnFBeTBUYTloaWJxY2s4Q2dXU3RqOVFISnJFcnlqQ0txZlFrMnctcDU4cXMxdTBhcXc3UFBOMVZGNkY1SS1feHR3RzI5VHFBelRUY1hYSDViaFVqSURtUWpabDE1cVFPZEhrY1VESU5UZV9YMlpuZFlxZGlNRDNOM2RtNHJFME1iNkpQY0Zj?oc=5",
-          "source": "Crain's New York",
-          "snippet": "From exit strategy to impact strategy: How entrepreneurs are rethinking philanthropy&nbsp;&nbsp;Crain's New York",
-          "pub_date": "Mon, 30 Nov 2026 10:00:00 GMT"
-        },
-        {
-          "title": "Every Founder Plans for Growth, But Almost None Plan for the Exit. Here's What I Wish I'd Understood Sooner. - entrepreneur.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ1IwcXAwLW0wOUR3UTROejNURE9ORVB1NmdRRi1Ccm4wbjdRa2Rrcy05R3h0OTJkT0xrV2paVENfblRqRHVsZFVKZHJ2cDFTalhCcWpVc2J6YlBkeDNBMm1fUWE3dmRzY2ZtRkduR3lvQnFRVDFJMnNtTloyd0xSUlhFNDg2WmxZNFl1TzhuNEU4WUpB?oc=5",
-          "source": "entrepreneur.com",
-          "snippet": "Every Founder Plans for Growth, But Almost None Plan for the Exit. Here's What I Wish I'd Understood Sooner.&nbsp;&nbsp;entrepreneur.com",
-          "pub_date": "Wed, 12 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Exit strategies: When to sell and not to sell - Silicon Valley Bank",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXI2ZzYxYnJkdGhyZ1FlaVBlWXQ1RjB4ZnhCRWtFVEpBZ0FPZnB4amFmV2xxVmxJbXRMR0dfeHlmWkw2V0syR3pfdGdMaGJvMDVPQ1FYZUgwaU1wcnRFVkU0aExWQ01yQUJFQTd3Z0NrZG9sR3Q3XzQ5cF9IZEJuWDdsNmZ5dUJjVjZ3NEZqQ2preC1henhFRnV6MWtXRWc?oc=5",
-          "source": "Silicon Valley Bank",
-          "snippet": "Exit strategies: When to sell and not to sell&nbsp;&nbsp;Silicon Valley Bank",
-          "pub_date": "Tue, 06 Oct 2026 13:48:39 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 3,
       "title": "What We Learned Selling Fish Food and Nike Shoes",
       "sub": "Strategic Planning & Execution",
       "authors": "Rafa Loyo & Jim Randall",
-      "articles": [
-        {
-          "title": "Indra Group reorganizes itsManagement Committee to align with its new operating model - Indra Group",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXp3anE4OVZMTDNtYnlEcjRoTHhRVDUzQnIyckplanJXWk5yelNWaklIeEtZOVVmUVdoZ19raGk5dkdNRVBic2FLcFo4OE4yc3ptc2wtUGFlYVA4NVE4bl9aT0JLZnVma0hMZFl6aGlkSjVUMUlQcUlEczB3Q25LVzlMWGk3azNqbU43cWRTREdsMl9lNnZiYnRhSEZUWHh2ZFZONGVkXzczNlA5NjZ3eklwXzRWeDc1RGJwVA?oc=5",
-          "source": "Indra Group",
-          "snippet": "Indra Group reorganizes itsManagement Committee to align with its new operating model&nbsp;&nbsp;Indra Group",
-          "pub_date": "Tue, 29 Sep 2026 21:05:20 GMT"
-        },
-        {
-          "title": "Wrike Now Offers a Strategic Portfolio Management Solution to Bridge Strategy and Execution, Enabling Organizations to Plan and Deliver True Transformation - Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOQWJ3elhwY2E1ZHFBalM5VHpoTEkxRHYyUFhMZVpYcmpvcTJoa3MyakZIRlhVdTRKNnZRNGZRajFSREFZRGRrQ2hlV2xJNExJSGFYd1B1Yy03d1BCRkdLWWx0cGtXaEdLbnNhc2lBTHc3Q2ZCb3ZRbkt3a0xGRWZaZlRxNTgzVjZnZXVDZy1SdFZlLTl3c2tERjQyRmR5YTF4WnhPVmJBbEM0QU1ydWlaRHhCUWJLd080M18wN0ZRMXlURWRDdjFaUElMWE5vVGZRc3lCRjdGNWVQblRONGRJSk50VGFaelgyNU1jcmozTDZGY0QwdndOZGRuaGZPdndhaWNfeFFqcldKMDRXdHdEODNEeEt4UUJ3XzNzLWhZMFZGdm81SEZSRFlVdXNjN3ZHV0djSE93?oc=5",
-          "source": "Business Wire",
-          "snippet": "Wrike Now Offers a Strategic Portfolio Management Solution to Bridge Strategy and Execution, Enabling Organizations to Plan and Deliver True Transformation&nbsp;&nbsp;Business Wire",
-          "pub_date": "Tue, 14 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "C-suite sync: Turning strategy into enterprise execution - Supply Chain Management Review",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT21KRVhzamUwWDhaRXhsejUzVWlnWWo1Nm9zd3U2QUJRV2I3eGRzZmQ5VUlTVmdLdldCaFBzRUVXVmc5cHhiN2xoQWRsa3dZWXA4VzZ2dnk2eEJoa05mYTRmd0RWSm1YVVZuMjNxZGwyTHZRRnhNaHJ0MU1rb09VSmVyNUpPY1lFME5Neg?oc=5",
-          "source": "Supply Chain Management Review",
-          "snippet": "C-suite sync: Turning strategy into enterprise execution&nbsp;&nbsp;Supply Chain Management Review",
-          "pub_date": "Tue, 12 May 2026 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 4,
       "title": "Every Day Without a Real Sales Strategy is a Donation",
       "sub": "Sales Strategy",
       "authors": "Deb & Brandon",
-      "articles": [
-        {
-          "title": "B2B Growth Masters\u2019 Formula for Repeatably Capturing New Customers - Bain & Company",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnFuY29VYUwzZ2FBUUstT3NwOGJncXBFSm03ajFydXhEMUxzOVZRaXE0VndTOEtzX2ZfQUtySjJFX1F3ek1aTXRreFFJLUdyOWY1bWZ3RFZiTGNTNFlIVmtHVURtOW55bzBsVFREVXJudUE4TmhqZUVOSFZLUE5YNE1weU5NV0Rla3hxMW1oZDhTd3ZvR1lUQm9xRm04cFVQNUZBQ19lZnBxMnFBZXJjQVNNV2RWMWJsMmJV?oc=5",
-          "source": "Bain & Company",
-          "snippet": "B2B Growth Masters\u2019 Formula for Repeatably Capturing New Customers&nbsp;&nbsp;Bain & Company",
-          "pub_date": "Mon, 30 Mar 2026 07:00:00 GMT"
-        },
-        {
-          "title": "The surprising economics of B2B growth: The new survival threshold\u2014and what it takes to thrive - McKinsey & Company",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF9ESENPR051cXUxeXhTRWdnZlNlSnVFb09xUE9tcHVhYmZwVUJSSnhnVFVuZHl5YXp1UDZseHBVaEFwTW04TFBSYUZFczVpUUJWRzhKVDd6b05ycDd6emR0bFlhbUhDUlhKakRnVGVyYTNoRjk0Ti1wZDR0RUd6cmZldHdfWDFLU3VjWHBib1NPVlY4NmRqZEdkajg4WVZOWVljaVZVVmRPdDVXcXB3a1dYSlZrSHM1MUxXS0pjWGRtdTcweHVNXy04a01fcVNza1E5TzctSGhyMkVwSEFXenRQcnVUSUdLd3VqbGszLWZtUVNKQ2phZk13ckNIbC1f?oc=5",
-          "source": "McKinsey & Company",
-          "snippet": "The surprising economics of B2B growth: The new survival threshold\u2014and what it takes to thrive&nbsp;&nbsp;McKinsey & Company",
-          "pub_date": "Thu, 28 May 2026 07:00:00 GMT"
-        },
-        {
-          "title": "4 B2B Commerce Strategies That Can Drive New Revenue Growth - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDM4VkRxNjVZZGs0YU1hTW14aHdINmxucnBiYlpvcXBXZE9reklsSUd4WVllOXZfZUJINGlzZVNLWktXaTNfSWpMSGI1VjVnUVdoSmg5TEIwblUySTRneXNQZjhONHhfVnpLZ3ZkNjJsZkdfMXR5YXo5QUF3SUxxeU83NFFlYV9fMDV0ZTY2TV9leXZmRlRqQkg3ZGpKZw?oc=5",
-          "source": "WSJ",
-          "snippet": "4 B2B Commerce Strategies That Can Drive New Revenue Growth&nbsp;&nbsp;WSJ",
-          "pub_date": "Wed, 29 May 2024 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 5,
       "title": "What Does Your Marketing Smell Like?",
       "sub": "Branding & Marketing",
       "authors": "Kayli Simpson & Yasmin West",
-      "articles": [
-        {
-          "title": "Anthropic CEO Dario Amodei spends up to 40% of his time building company culture - Storyboard18",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeVJRNEpLTERIWF9xeFhTVDlKdmRYWDdhdENKbU1ncnd0MlFUMjBRLUZDMm8xUXhtWU5uWk9sYTdHTFl4eW14RW5OWlI5ZzVKQmpvbURfVUQtRFYzRnpPTFJtd1BESkM3UEFvbnJlYlo1bTFsWkJrTnRNSUNyTDMycTBPbXpwYzVaM1pfakcxeHU0bmdCa3VhTW5fdFhqMzcyTXVRbElPQndkbl9HODBvTkdSdXU5b3JMTkN0RTlSR2d4a3h2SjJBbGNlMjVkYTMt0gHWAUFVX3lxTE5xVFJiT05jcE1DWXpRZlBsTU14M1h4ZWhCQWpyMUpXVEJKTFdFZS1sZnVzUW15Zm9fSnFXQjVlYURrOHZTa0VWZlpTMVQzcWdMUlp6Q1Z3blA0S3hYQ1NwT0VPZW9XMGhZOHNnd05idV9pTGNCU0pFbFBaOXJnZkVnd0dnRGtkU0MwcG8tLWh0clVfTEp1UEp5RHBiam1kMlhjTFBRUElJTlFCczNGOWZsOGk3bXIzVEdmMVB2SUZlMG5ZVGNaQXFlZjlZbjNfRkVaRUpOcUE?oc=5",
-          "source": "Storyboard18",
-          "snippet": "Anthropic CEO Dario Amodei spends up to 40% of his time building company culture&nbsp;&nbsp;Storyboard18",
-          "pub_date": "Sun, 18 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Ulta\u2019s CMO on blending brand building and omnichannel marketing - Marketing Dive",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlFnSEozTXJJdnl5aWFJQTFGR0tkcnhrUnUyOTNZNlIwcHZiLWFnbm0tQ0FWZEZCTWZvdUFQeEFvQkIwOHdpMmZBR3I5WmNjRmFYb0xJMGhQWmJHYUdWUVdyWndOWTYwR1ZQQ2E4V1dMV2NrT0hpRzNaU1VKdUdoZHMwSFB4SlhYTkZKZ2hDdEdsSkJ6TW91UTZTWlNGaGVmcUE?oc=5",
-          "source": "Marketing Dive",
-          "snippet": "Ulta\u2019s CMO on blending brand building and omnichannel marketing&nbsp;&nbsp;Marketing Dive",
-          "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "title": "From Heritage to Happy Hour: How Campari Keeps Iconic Brands Moving With Culture - ADWEEK",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOME5NSGZueEQtNEplYmN2bWt2NHBnYWlPNEM3Wm5JYnhlMzNxSGpiRkxhN1NmVVh2UnVFa0dXTG1rNFA3d05RdkRNcUkxcGlaMVRSTklhZDFpVkttRVN1SFFGY2lVRDRncTQ3WXQwYkx3NW55MHdiTGlYVlN0ZXBJa0NtYjVCa21FOFF6eFNFYVZPcVFyTk91OG5rZ2FRX1M0MnNvalZFQW1PVXBUZDJIcmFaSlMtUFJkVFZz?oc=5",
-          "source": "ADWEEK",
-          "snippet": "From Heritage to Happy Hour: How Campari Keeps Iconic Brands Moving With Culture&nbsp;&nbsp;ADWEEK",
-          "pub_date": "Tue, 29 Sep 2026 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 6,
       "title": "The Talent Engine",
       "sub": "Talent & People Strategy",
       "authors": "Caleb Hawkins, Darla Klein & Yasmin West",
-      "articles": [
-        {
-          "title": "Developing a Scalable Global People Strategy that Lasts - ADP",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDhpbEV3OUR2UkhJMUJlR0JJZ0M3dl85Q1AzNkRfTnltYlhDTDR6NDFoU0JEeUZkTTJlR0V6U21OS21UN2ZhbG1maUhBOHdLVkdFaGtuM01Sc0R3S21BWGlIOEpRam9YRzVDZjkxODdlbDUxenVtNkcyV0dyVWljSTFldlFtc2dORFROSVdnbFZULTgwemg3MmxoM3Bid1V1YUlmOVZKX0NhbTAyZGxMNTFR?oc=5",
-          "source": "ADP",
-          "snippet": "Developing a Scalable Global People Strategy that Lasts&nbsp;&nbsp;ADP",
-          "pub_date": "Thu, 12 Nov 2026 16:19:53 GMT"
-        },
-        {
-          "title": "Precision Over Scale: The New Rules of Hiring in 2026 - SHRM",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFVYR0VscXJpMmVqV2dwazJDTkstVDJTNG9uTlZlWHJPVkFqQ0MzZTRQSUYwUDZweWw2dE52THZKSnhBTzQtb1g5UUYzbmJTbjFJcXlVYno2ZzU4aE0yNVRwN2RIN05xTWJVWnZQejVyY2xRNmJ2SF83QmVHel9GYmdWTEdEMWZLMVk5OThMNTF0TmdKR1F4bG84cnZRZ0FU?oc=5",
-          "source": "SHRM",
-          "snippet": "Precision Over Scale: The New Rules of Hiring in 2026&nbsp;&nbsp;SHRM",
-          "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Cognizant (CTSH) Selects Oracle (ORCL) Fusion Cloud Recruiting to Scale Global Talent Acquisition - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYjVkTXhZazZ5NG5PbGVJUTd0RkI5STBHb1Vuc3RJT3VSeVFiTjk3Qm9MU3Nhb3Vwa1pXSXR4SXVHWjhuMUhSTkY3RkVTOFNVV1NpYVZPNGZQNGY4YlJ4Q095VHpBMlZ1bEZacWdOMEItYzRlT0NZaDIwMVhwNHYzLVJybVRTbHRVYlIybGc3OWRVQ09QdFJ0dlVFZ1plaE0?oc=5",
-          "source": "Yahoo Finance",
-          "snippet": "Cognizant (CTSH) Selects Oracle (ORCL) Fusion Cloud Recruiting to Scale Global Talent Acquisition&nbsp;&nbsp;Yahoo Finance",
-          "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 7,
       "title": "Death by KPIs",
       "sub": "Metrics & Performance",
       "authors": "H\u00e9ctor Arias, Matt Radicelli & Jim Randall",
-      "articles": [
-        {
-          "title": "33 Real Estate Metrics to Track in 2026 - Oracle NetSuite",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjh6TUJWZy14dnBWaFphckdRRThpd0NUeGhDcUlxMGFzTF9UYjdkbmZZRFNNdFZUal92d0ZQekY0VFpJYU0yR1RqLTNpdXFuQllrVmR0Vi0xQ2xONXgtNVFOM3RLQXNkZEhzY1NXV0ZOSDRNbzFCbF84ZFY1OG1UOFE0SXpGWDc4a2tpWGJfR0YtV2tYVTNXZg?oc=5",
-          "source": "Oracle NetSuite",
-          "snippet": "33 Real Estate Metrics to Track in 2026&nbsp;&nbsp;Oracle NetSuite",
-          "pub_date": "Thu, 12 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Social media KPIs: 31 metrics to track in 2026 - Hootsuite Blog",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92dGhtdnRxbFlLRWJYQTVZWVNwcmdlUkVINjYtN1VqRkpqa2FUVXJYYjlubHdUcEtlSEplcnZXOWlMbWRqTE1tU0NGaWZMX1ZQYlRxeUQtb3k?oc=5",
-          "source": "Hootsuite Blog",
-          "snippet": "Social media KPIs: 31 metrics to track in 2026&nbsp;&nbsp;Hootsuite Blog",
-          "pub_date": "Tue, 20 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "title": "14 Tools to Track KPIs for Your Business - Business.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWNPSTVTUDVYYURoVkZKa0ItNEtQbmJqWlNJTlIzUVZqclAxMHFaajNobC1JbGNkZGZVajN6MWJLT1pJcXktVG10VG8zUUljdU43NU5WR1cyNDB4QkxONlJkb3hJR2FfNzdGZHd1VWhPbTktdU1vdTEzamFWY2ZFVDNKUFIwRG91ZDdWU1UyN2twNFpLd1JjU3EzTUpjdw?oc=5",
-          "source": "Business.com",
-          "snippet": "14 Tools to Track KPIs for Your Business&nbsp;&nbsp;Business.com",
-          "pub_date": "Thu, 03 Sep 2026 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 8,
       "title": "The Third Monitor Theory",
       "sub": "AI in Business",
       "authors": "Hudson Shank & Jonathan Slain",
-      "articles": [
-        {
-          "title": "Beyond Productivity: At Yale, Business Leaders Examine AI's Next Competitive Frontier - Yale School of Management",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmx6S0RodXAzd1pKNUtyaGVnTXI1SGZydFBEWkhTRGt1cVoyVG1wWEpqa0JmLWlXdnRNLXdKSDJ1NzI5b3RYUW1pZGNwTWk5VVRBSmg5UmdxcDFPcDVsM1RieW95NUNkYlFyZjJvNnI5ZU5EeXVRS1NrdGQ0SU8yZjNRd2xLUjI0dUZQWmVndkE3bnlNQW1XR0N3bV9uWDV1ci1iNFBreEVaUlB5SXJfOQ?oc=5",
-          "source": "Yale School of Management",
-          "snippet": "Beyond Productivity: At Yale, Business Leaders Examine AI's Next Competitive Frontier&nbsp;&nbsp;Yale School of Management",
-          "pub_date": "Fri, 06 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Top AI Time-Saving and Productivity Hacks From 12 CEOs and Bosses - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc010ZUhURC0wVGNKMTdRUWVyTnZFVXRWODBxaVc3MWYyeU52bG1PdHVaTU45aS1mSG13Ulh2eUtmcU5qNXhma2VDLWo0UlpDLWMyU0lZc1ZkcHZzZXVrVXlpNGNObGVxRnVTMlVBc2RQLTk2bWtJaWFmeW1BMlBHNml5SktYdEdaLWJ3VmpYTU55bHB6cVpUVW5LWG1WR2lhRng0SXYwcHdFYXJTanJn?oc=5",
-          "source": "Bloomberg.com",
-          "snippet": "Top AI Time-Saving and Productivity Hacks From 12 CEOs and Bosses&nbsp;&nbsp;Bloomberg.com",
-          "pub_date": "Tue, 12 May 2026 07:00:00 GMT"
-        },
-        {
-          "title": "90% of executives say AI hasn\u2019t boosted productivity. Some are still cutting jobs - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LZWF5Vkc3Wk9DVVd5aE83ZGVhbWMyb3U3MW1kcHljOHdwcjdjTmt1SmU5bFVRblVaZGJsRndNRS1fWExxc3IyZDBJcnlxZHhYVUFhV1pBSzVRS0R1RVJlNVYxM0pzRXZKcG96RExTdTVlMnhBWDNMUlVuUGM?oc=5",
-          "source": "Fortune",
-          "snippet": "90% of executives say AI hasn\u2019t boosted productivity. Some are still cutting jobs&nbsp;&nbsp;Fortune",
-          "pub_date": "Sat, 22 Aug 2026 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 9,
       "title": "How Could You Be Successful and Not Have It?",
       "sub": "Imposter Syndrome & Leadership Psychology",
       "authors": "Samantha Frost, Caleb Hawkins & Rafa Loyo",
-      "articles": [
-        {
-          "title": "Redirect imposter syndrome into self-assurance - SmartBrief",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWlSQ3p1c1lWT2t6OUJ2Qk82ZkdWUDJ3d2dZYUNnT3IxaFY5RDdENHk2QW9jV2tFcE85SUp6aE13SGtMajJGY2x3YW9DSUZSd0ttdkZSSmZFOTNnT3J1QmlITndrOTVjQ0ZDR0FqUnlueHVHWnhNWHJpTlFNcDdWQ3pzQm01em93NVE?oc=5",
-          "source": "SmartBrief",
-          "snippet": "Redirect imposter syndrome into self-assurance&nbsp;&nbsp;SmartBrief",
-          "pub_date": "Mon, 23 Nov 2026 21:15:50 GMT"
-        },
-        {
-          "title": "Women Travel Leaders Face Imposter Syndrome, Despite Dominating The Industry - Forbes",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeThKb2JyV0djX2Rjdlg3QmtrWEhGcW00Um9JUmtSU2hpWVotRTJmblZnc2dKMnAyckVFSjc5Z0s5MnRvNFFHZmJuY014amE5MGpYV0NlQ2lZVDk0WmdfV2l1RE90N0xNTGZqUk9sVWpQT1RNTFVwTms4ejJNSUdKTkJQVWV1bUthNzdMNl9ra3Z5TjV1NE5OMU05UktRVXI4N1dNb3ZFU2R6THNmcmxKTUhQNHhmN28?oc=5",
-          "source": "Forbes",
-          "snippet": "Women Travel Leaders Face Imposter Syndrome, Despite Dominating The Industry&nbsp;&nbsp;Forbes",
-          "pub_date": "Sat, 31 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Construction\u2019s promotion structure breeds impostor syndrome - Construction Dive",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1JmS0VSMFlBV3hJR0MtTDhpTEk1REp3SzJoenhQaVczSHI2ZlNpekFSNVF5MGR5WlRjbEw2SlJNZ0lZRVV1QldKMlhTMWI2SWpjcHRXVmhEdk1GdDNncUFzRGZ4MGJucUFpaW9zdll0bnhScVppTXYtYUwzSDBNZ2FBNmVqWTVUR2tiZHJJUi0?oc=5",
-          "source": "Construction Dive",
-          "snippet": "Construction\u2019s promotion structure breeds impostor syndrome&nbsp;&nbsp;Construction Dive",
-          "pub_date": "Mon, 26 Oct 2026 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     },
     {
       "chapter": 10,
       "title": "Coming Up for Air",
       "sub": "Life Planning & Work-Life Design",
       "authors": "Samantha Frost, Jonathan & Katherine Slain",
-      "articles": [
-        {
-          "title": "20 Must-Read Books for Entrepreneurs This Year - US Chamber",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb1llUjNSOVpIdVZveks2YmtaRmwtUms2aXJzc3JqZWVTckZaS3MtMkFKWDQ1NkItWmN5Y1ZrUjNyZHRYOC03aFF1WXQydUVqdmJXRTB3X3VzakRFbnhDd0hueHFhcTRadi1SOXRqV2VGUQ?oc=5",
-          "source": "US Chamber",
-          "snippet": "20 Must-Read Books for Entrepreneurs This Year&nbsp;&nbsp;US Chamber",
-          "pub_date": "Fri, 07 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "HPU Student Entrepreneurs Earn $30,000 in Business Plan Competition - High Point University",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDVfMnhZS3JndXJ4eV9iV3M2ZlA1bUxsMXZvVWlRVkdKLUlyVkRPRUtWakxPTmdLUk5zS05pelQxbEtONV8tYUhOM2Z3cHVMN3BsWDduUy02cWFaR2Y0S2RhNmtUU1pYZDFHa1FtMl92cjFsd2VtOXBQMFNtajZ4V3V4dkJhRzlqSmt0SzdqS2sxdU4yQmlCb2hiM1FGWlBqeFZQMF9LbEQ?oc=5",
-          "source": "High Point University",
-          "snippet": "HPU Student Entrepreneurs Earn $30,000 in Business Plan Competition&nbsp;&nbsp;High Point University",
-          "pub_date": "Thu, 16 Apr 2026 07:00:00 GMT"
-        },
-        {
-          "title": "75% of Founders Regret Selling Their Business Within a Year \u2014 Here's How to Walk Away With More Than Just Money - Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3AyQ1laMWg4RFBmUUNfa1RsZXh0YUdxLXAyOEhlVlFiZzBkM1M2azVCbmtYUHpOZkh5SlpibFUxWmtsOGpEUkRHaHhhZEtEODJQUF8tN1RadUhUd1FBaVA1akZlSTRrRHB1cnZuMExrQ1YtNXVUQnl5cERTVVctY1pfRjZWcHhhNmtYOG1VRHZ0UEFfb1U5Wlh3TzBHd3c4V0RObWE4bmhlaTdGcGFQaDJ2LWRPQVJ0SUk5SHBLQlhnQTE2Rmtya2JySHlKb0RScEhLTExhN000NzdBaXo5UWNPelJuWDVmbGQ4RA?oc=5",
-          "source": "Entrepreneur",
-          "snippet": "75% of Founders Regret Selling Their Business Within a Year \u2014 Here's How to Walk Away With More Than Just Money&nbsp;&nbsp;Entrepreneur",
-          "pub_date": "Thu, 30 Jul 2026 07:00:00 GMT"
-        }
-      ],
-      "scraped_at": "2026-12-03"
+      "articles": [],
+      "scraped_at": "2026-12-04"
     }
   ]
 }
