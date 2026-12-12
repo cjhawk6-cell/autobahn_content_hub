@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:00:17.313968+00:00",
+  "generated_at": "2026-12-12T04:50:34.427812+00:00",
   "chapters": [
     {
       "chapter": 1,
@@ -7,6 +7,13 @@
       "sub": "Leadership & Scaling",
       "authors": "Katherine Slain",
       "articles": [
+        {
+          "title": "AI scaling\u2019s paradox: accelerating & breaking confusing economy - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEk0MmxDU3hMSDJoOTVoRDByMERGVi1nT1oxdVZOaUdwR3ViUkNZdG1DZXA3M251X2l5bFpOckhCVXlWN0lSVkV3MFBIYXhSY0dqZkhWNTE5TngzN3VLQ1VrUmE4YjFYNWE1QkUzNEh1ZFJld3E0UGZYaFNnYmUybm9SdHNhREE?oc=5",
+          "source": "Fortune",
+          "snippet": "AI scaling\u2019s paradox: accelerating & breaking confusing economy&nbsp;&nbsp;Fortune",
+          "pub_date": "Fri, 11 Dec 2026 12:30:00 GMT"
+        },
         {
           "title": "NioCorp Strengthens Executive Team in Preparation for Full-Scale Construction and Operations - NioCorp Developments Ltd.",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXhGT19XVzN5SGJ2a1FrNHhJdWpxYXJ3Y2tvZm1jeXRLSnRkUTNkX3h2RnYyVDRMX3lDU2kwdmFCMjdFeV84aU5raW1YZ1ZVS2lOVzlNNTRJeXk2RU9IcTJfOFlxQVR5V1NqWTBSMlgxX190RjlWMnhpdWd1aWxVeFFsZURrWm5yd2k0VzlJcElUekhzaFdnSG5OaVhTbXVsSTlpeVdhZHktY0tHVWFyZG9aNHZDVHg1?oc=5",
@@ -20,16 +27,9 @@
           "source": "Stanford Graduate School of Business",
           "snippet": "What Executives Need to Understand Before Scaling AI Across the Organization&nbsp;&nbsp;Stanford Graduate School of Business",
           "pub_date": "Tue, 04 Aug 2026 17:23:25 GMT"
-        },
-        {
-          "title": "Alpha Compute Strengthens Executive Team To Scale Global Infrastructure Business - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDJTYWxBenpYdng5X1liMVlMbGhHNmxLYXAxUGhMNEpyWkVwU3pvX2V3aUhXbVZMYXRCV2FGMDVHVFhOdUlMdXMtRVIzMUcxQ3VkTlQxSmlpVlBGZEtYcU1hZ2pLMW05SGxLZ0ZaN09mVFJlNTczRGlOc0dVdW53eEMxdHMzQlZqQjh2elI4ZU1pNFhleTNhZDF4STlqU0I5RDVVT3UyZw?oc=5",
-          "source": "Yahoo Finance",
-          "snippet": "Alpha Compute Strengthens Executive Team To Scale Global Infrastructure Business&nbsp;&nbsp;Yahoo Finance",
-          "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 2,
@@ -37,13 +37,6 @@
       "sub": "M&A & Business Valuation",
       "authors": "Paul Belair & George Hohman",
       "articles": [
-        {
-          "title": "75% of Founders Regret Selling Their Business Within a Year \u2014 Here's How to Walk Away With More Than Just Money - Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3AyQ1laMWg4RFBmUUNfa1RsZXh0YUdxLXAyOEhlVlFiZzBkM1M2azVCbmtYUHpOZkh5SlpibFUxWmtsOGpEUkRHaHhhZEtEODJQUF8tN1RadUhUd1FBaVA1akZlSTRrRHB1cnZuMExrQ1YtNXVUQnl5cERTVVctY1pfRjZWcHhhNmtYOG1VRHZ0UEFfb1U5Wlh3TzBHd3c4V0RObWE4bmhlaTdGcGFQaDJ2LWRPQVJ0SUk5SHBLQlhnQTE2Rmtya2JySHlKb0RScEhLTExhN000NzdBaXo5UWNPelJuWDVmbGQ4RA?oc=5",
-          "source": "Entrepreneur",
-          "snippet": "75% of Founders Regret Selling Their Business Within a Year \u2014 Here's How to Walk Away With More Than Just Money&nbsp;&nbsp;Entrepreneur",
-          "pub_date": "Thu, 30 Jul 2026 07:00:00 GMT"
-        },
         {
           "title": "Exit strategies: When to sell and not to sell - Silicon Valley Bank",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXI2ZzYxYnJkdGhyZ1FlaVBlWXQ1RjB4ZnhCRWtFVEpBZ0FPZnB4amFmV2xxVmxJbXRMR0dfeHlmWkw2V0syR3pfdGdMaGJvMDVPQ1FYZUgwaU1wcnRFVkU0aExWQ01yQUJFQTd3Z0NrZG9sR3Q3XzQ5cF9IZEJuWDdsNmZ5dUJjVjZ3NEZqQ2preC1henhFRnV6MWtXRWc?oc=5",
@@ -57,9 +50,16 @@
           "source": "US Chamber",
           "snippet": "How to Create an Exit Strategy for Your Business&nbsp;&nbsp;US Chamber",
           "pub_date": "Tue, 03 Feb 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Business Exit Strategies - J.P. Morgan Private Bank",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalJUT0c3NEFPTndZX08zeGN0dXVFOEJVcmVLRml0QUNjb2xXU3Nxd2ZjOW1mUVUtc0F6SDZ0M056b2Rpd21ZZWF6aVBpOHZESjRiMEtKYk13Sm52VTJJTzV5ZzhFVTE5LVVtcVN4aVpiUzJYUUEtclFONlM4S0NzS3owaFRDT3p6Z2NoZlhjSUh1QnhsWTkyT3pKQkJZR3YxWnZHSHpHTDQ3MEtSRDdBb1JDTVJrb1U?oc=5",
+          "source": "J.P. Morgan Private Bank",
+          "snippet": "Business Exit Strategies&nbsp;&nbsp;J.P. Morgan Private Bank",
+          "pub_date": "Fri, 03 Jul 2026 02:20:32 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 3,
@@ -89,7 +89,7 @@
           "pub_date": "Tue, 15 Sep 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 4,
@@ -119,7 +119,7 @@
           "pub_date": "Thu, 18 Jun 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 5,
@@ -135,21 +135,21 @@
           "pub_date": "Tue, 17 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Ulta\u2019s CMO on blending brand building and omnichannel marketing - Marketing Dive",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlFnSEozTXJJdnl5aWFJQTFGR0tkcnhrUnUyOTNZNlIwcHZiLWFnbm0tQ0FWZEZCTWZvdUFQeEFvQkIwOHdpMmZBR3I5WmNjRmFYb0xJMGhQWmJHYUdWUVdyWndOWTYwR1ZQQ2E4V1dMV2NrT0hpRzNaU1VKdUdoZHMwSFB4SlhYTkZKZ2hDdEdsSkJ6TW91UTZTWlNGaGVmcUE?oc=5",
-          "source": "Marketing Dive",
-          "snippet": "Ulta\u2019s CMO on blending brand building and omnichannel marketing&nbsp;&nbsp;Marketing Dive",
-          "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT"
+          "title": "African brands hold just 15% of top spots as boards slash budgets - The Media Online",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGhNLVJYYVFLeko2MWpodWh1Q3lpOVhGd0ZSeWJicjA3N2RkNUsySzhJM09RckF1VDZjSm5yTW9pQ2xGdHV0SDFIZHNWb2huSDJoNldKWEpyZ3YxSGZpTkpwbldfU3h6X2dFZHdPUTZvd0VwLXgyUzk4Q0o5QWhJUEY1S2pIcVVoMGhRUUlGZ2FBdHNGaDRMU1FEVXNLSF9SN3FjR1RDSTlyZw?oc=5",
+          "source": "The Media Online",
+          "snippet": "African brands hold just 15% of top spots as boards slash budgets&nbsp;&nbsp;The Media Online",
+          "pub_date": "Thu, 26 Nov 2026 04:53:33 GMT"
         },
         {
-          "title": "Why JBL is building marketing around culture not campaigns - Brand Innovators",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXpYamE0dkF6MWVkcEkwUHlnSHk5bUtIbmV4ZTlDNEk3MEpURWZDdUo5b1Q4aTMtZkIzUy1scXU3VEJUREY2Vks0NjFGV0s2QXYtejBPMm93NlRrSC00MHRSdlpQcnJqeW00akp4eFRLeTZwRGxOV1BEQmR0eEpoVXB0cFpPaUhVeTBtU3E3WGxfZw?oc=5",
-          "source": "Brand Innovators",
-          "snippet": "Why JBL is building marketing around culture not campaigns&nbsp;&nbsp;Brand Innovators",
-          "pub_date": "Wed, 08 Apr 2026 07:00:00 GMT"
+          "title": "Anthropic CEO Dario Amodei spends up to 40% of his time building company culture - Storyboard18",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeVJRNEpLTERIWF9xeFhTVDlKdmRYWDdhdENKbU1ncnd0MlFUMjBRLUZDMm8xUXhtWU5uWk9sYTdHTFl4eW14RW5OWlI5ZzVKQmpvbURfVUQtRFYzRnpPTFJtd1BESkM3UEFvbnJlYlo1bTFsWkJrTnRNSUNyTDMycTBPbXpwYzVaM1pfakcxeHU0bmdCa3VhTW5fdFhqMzcyTXVRbElPQndkbl9HODBvTkdSdXU5b3JMTkN0RTlSR2d4a3h2SjJBbGNlMjVkYTMt0gHWAUFVX3lxTE5xVFJiT05jcE1DWXpRZlBsTU14M1h4ZWhCQWpyMUpXVEJKTFdFZS1sZnVzUW15Zm9fSnFXQjVlYURrOHZTa0VWZlpTMVQzcWdMUlp6Q1Z3blA0S3hYQ1NwT0VPZW9XMGhZOHNnd05idV9pTGNCU0pFbFBaOXJnZkVnd0dnRGtkU0MwcG8tLWh0clVfTEp1UEp5RHBiam1kMlhjTFBRUElJTlFCczNGOWZsOGk3bXIzVEdmMVB2SUZlMG5ZVGNaQXFlZjlZbjNfRkVaRUpOcUE?oc=5",
+          "source": "Storyboard18",
+          "snippet": "Anthropic CEO Dario Amodei spends up to 40% of his time building company culture&nbsp;&nbsp;Storyboard18",
+          "pub_date": "Sun, 18 Oct 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 6,
@@ -165,21 +165,21 @@
           "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT"
         },
         {
-          "title": "Cognizant (CTSH) Selects Oracle (ORCL) Fusion Cloud Recruiting to Scale Global Talent Acquisition - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYjVkTXhZazZ5NG5PbGVJUTd0RkI5STBHb1Vuc3RJT3VSeVFiTjk3Qm9MU3Nhb3Vwa1pXSXR4SXVHWjhuMUhSTkY3RkVTOFNVV1NpYVZPNGZQNGY4YlJ4Q095VHpBMlZ1bEZacWdOMEItYzRlT0NZaDIwMVhwNHYzLVJybVRTbHRVYlIybGc3OWRVQ09QdFJ0dlVFZ1plaE0?oc=5",
-          "source": "Yahoo Finance",
-          "snippet": "Cognizant (CTSH) Selects Oracle (ORCL) Fusion Cloud Recruiting to Scale Global Talent Acquisition&nbsp;&nbsp;Yahoo Finance",
-          "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT"
-        },
-        {
           "title": "Sila Appoints Lindsay Putzer as Vice President of People to Scale Operations and Recruitment - Business Wire",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM005Qkp2UmFseU9SbEthZWN4akFzaUJwM2ZDOV96RkRzc3Q5Mnk2VE5kY04tU1NvUExUMWtoQlgwSW5tUDFjdVVVNHFCNnVYb3RmSjgxVExmQjItc2RXdEFqR1hmN3BJRHoydmg0UlhQWjFzTHNZNUZ4dGt1WkxzUThPUGdfVW9kWEpEUnVybExqNzJoeU8xTmpvXzc1T01LMjFkMkpvM2k2S1VULWhxUWQtTDFmS1FDNVZNb3RwajZMNjUzbUtWSWtBVTZueWo2a0s4UHdkaV9PaXFEMHhUY0pTRQ?oc=5",
           "source": "Business Wire",
           "snippet": "Sila Appoints Lindsay Putzer as Vice President of People to Scale Operations and Recruitment&nbsp;&nbsp;Business Wire",
           "pub_date": "Tue, 01 Dec 2026 14:07:53 GMT"
+        },
+        {
+          "title": "Cognizant (CTSH) Selects Oracle (ORCL) Fusion Cloud Recruiting to Scale Global Talent Acquisition - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYjVkTXhZazZ5NG5PbGVJUTd0RkI5STBHb1Vuc3RJT3VSeVFiTjk3Qm9MU3Nhb3Vwa1pXSXR4SXVHWjhuMUhSTkY3RkVTOFNVV1NpYVZPNGZQNGY4YlJ4Q095VHpBMlZ1bEZacWdOMEItYzRlT0NZaDIwMVhwNHYzLVJybVRTbHRVYlIybGc3OWRVQ09QdFJ0dlVFZ1plaE0?oc=5",
+          "source": "Yahoo Finance",
+          "snippet": "Cognizant (CTSH) Selects Oracle (ORCL) Fusion Cloud Recruiting to Scale Global Talent Acquisition&nbsp;&nbsp;Yahoo Finance",
+          "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 7,
@@ -187,13 +187,6 @@
       "sub": "Metrics & Performance",
       "authors": "H\u00e9ctor Arias, Matt Radicelli & Jim Randall",
       "articles": [
-        {
-          "title": "7 Key Marketing KPIs to Track & How to Measure Them - Harvard Business School Online",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DMEVEdVZHSGZaeG1BQjM0UkFuNHV0WjRlaWVGQ2RZVUhwR05jYk5nVFlGQ0t5TU1NNE5CYXRzTmN6NUxDMEMyQnpqWllWcEdnNjYteUhiQnZOQWc?oc=5",
-          "source": "Harvard Business School Online",
-          "snippet": "7 Key Marketing KPIs to Track & How to Measure Them&nbsp;&nbsp;Harvard Business School Online",
-          "pub_date": "Wed, 21 Oct 2026 07:00:00 GMT"
-        },
         {
           "title": "33 Real Estate Metrics to Track in 2026 - Oracle NetSuite",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjh6TUJWZy14dnBWaFphckdRRThpd0NUeGhDcUlxMGFzTF9UYjdkbmZZRFNNdFZUal92d0ZQekY0VFpJYU0yR1RqLTNpdXFuQllrVmR0Vi0xQ2xONXgtNVFOM3RLQXNkZEhzY1NXV0ZOSDRNbzFCbF84ZFY1OG1UOFE0SXpGWDc4a2tpWGJfR0YtV2tYVTNXZg?oc=5",
@@ -207,9 +200,16 @@
           "source": "Hootsuite Blog",
           "snippet": "Social media KPIs: 31 metrics to track in 2026&nbsp;&nbsp;Hootsuite Blog",
           "pub_date": "Tue, 20 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "14 Tools to Track KPIs for Your Business - Business.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWNPSTVTUDVYYURoVkZKa0ItNEtQbmJqWlNJTlIzUVZqclAxMHFaajNobC1JbGNkZGZVajN6MWJLT1pJcXktVG10VG8zUUljdU43NU5WR1cyNDB4QkxONlJkb3hJR2FfNzdGZHd1VWhPbTktdU1vdTEzamFWY2ZFVDNKUFIwRG91ZDdWU1UyN2twNFpLd1JjU3EzTUpjdw?oc=5",
+          "source": "Business.com",
+          "snippet": "14 Tools to Track KPIs for Your Business&nbsp;&nbsp;Business.com",
+          "pub_date": "Thu, 03 Sep 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 8,
@@ -218,28 +218,28 @@
       "authors": "Hudson Shank & Jonathan Slain",
       "articles": [
         {
-          "title": "Top AI Time-Saving and Productivity Hacks From 12 CEOs and Bosses - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc010ZUhURC0wVGNKMTdRUWVyTnZFVXRWODBxaVc3MWYyeU52bG1PdHVaTU45aS1mSG13Ulh2eUtmcU5qNXhma2VDLWo0UlpDLWMyU0lZc1ZkcHZzZXVrVXlpNGNObGVxRnVTMlVBc2RQLTk2bWtJaWFmeW1BMlBHNml5SktYdEdaLWJ3VmpYTU55bHB6cVpUVW5LWG1WR2lhRng0SXYwcHdFYXJTanJn?oc=5",
-          "source": "Bloomberg.com",
-          "snippet": "Top AI Time-Saving and Productivity Hacks From 12 CEOs and Bosses&nbsp;&nbsp;Bloomberg.com",
-          "pub_date": "Tue, 12 May 2026 07:00:00 GMT"
+          "title": "5 trends for 2027 - IBM",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUnVzYldtY0RQdnMwRVZhVUk1UmtSZm5vSVNTQ0NMOFZCMGFPMW5xSmtZOUFvRDU2X3F4ZVZkMlhmdEd4QmUtaEhab0oxbmxnLVhOUGZUWkdOTVFXVkFLbFZzSW9TN2NQR0JLNjlEY18wMjZueFdzdF9GUTNmOFNwLVVMTUJrUWY3Tk9EUWpzYi1udjNGR2J1QjYzaVFYZw?oc=5",
+          "source": "IBM",
+          "snippet": "5 trends for 2027&nbsp;&nbsp;IBM",
+          "pub_date": "Fri, 04 Dec 2026 19:05:31 GMT"
         },
         {
-          "title": "90% of executives say AI hasn\u2019t boosted productivity. Some are still cutting jobs - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LZWF5Vkc3Wk9DVVd5aE83ZGVhbWMyb3U3MW1kcHljOHdwcjdjTmt1SmU5bFVRblVaZGJsRndNRS1fWExxc3IyZDBJcnlxZHhYVUFhV1pBSzVRS0R1RVJlNVYxM0pzRXZKcG96RExTdTVlMnhBWDNMUlVuUGM?oc=5",
+          "title": "Honeywell CEO says AI isn\u2019t about replacing workers but 'We all have to reskill ourselves\u2019 - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVUZfTEdhdi1OVVJFWGo2UUt5d3FYNHlDX1RBMGxwbGZTa1A3TkxzX1NRUUNIT1ZuY3RYMVlNWXZGMWhnYjZ3QmhSbjdGeklDaU9QZVczdjBlbTdHemhNWXFRd1RsZ3RydjZsUUhNeVlJMExmQjl3R242TlZKVjAzMjZ6OHhsc19icmZFa3pJbWxCV2luWFAxcVZ0MEc3Nk9yY0NiT1E1dVBZcW1teFE2VVpFLXdVUjA4clJXczgxZFZ0Qk1TVGFMN1B5R1lPbkxRRHJ4bU5oRDd1emRMTWtUZDdUOWxjZw?oc=5",
           "source": "Fortune",
-          "snippet": "90% of executives say AI hasn\u2019t boosted productivity. Some are still cutting jobs&nbsp;&nbsp;Fortune",
-          "pub_date": "Sat, 22 Aug 2026 07:00:00 GMT"
+          "snippet": "Honeywell CEO says AI isn\u2019t about replacing workers but 'We all have to reskill ourselves\u2019&nbsp;&nbsp;Fortune",
+          "pub_date": "Tue, 17 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "AI and Productivity: What Firms Are Saying on Earnings Calls - Federal Reserve Bank of St. Louis",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbHFUQWR0MFZkcm56MFVvUzZLNlRhNXloYXdTaklWRkxXcXFNNDhyT0pkZXdDWDNval9CVlZvZXZXeGtVZjQ1SENlbDFGRmg1LWxxMDVzLWJJdndJbW5IWlZhcDE1WE9kdVhoU2pEdzhTdUdpejFhelBZcjVHNVVta0JHTTdFaXZxajZaRjNqY2k2TndYZHRpQkRGSm4?oc=5",
-          "source": "Federal Reserve Bank of St. Louis",
-          "snippet": "AI and Productivity: What Firms Are Saying on Earnings Calls&nbsp;&nbsp;Federal Reserve Bank of St. Louis",
-          "pub_date": "Fri, 31 Jul 2026 07:00:00 GMT"
+          "title": "Technological Leadership in the Age of AI: Eight Keys to Transforming Businesses, Talent, and Decision-Making - Telef\u00f3nica",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTXpSUGxuQnp1QWdsZ3hXZWs4cXA1eUFrVTFMOHFuRzM4OWx6Q3BLOE5LRi02UllhOVhXVmJ1dnJBZ1k5cFZvSGZ4OU02algwT1VhMC1yamR2SjJlNUVMbmhzRW1EMmVDUXRKUUNUSVFfQXNqbFRGeTJ0aHAtVW9Jd2JOcExyOE1FQXd1OXlFSk9TRVFiaGc5WXR5QUczN19QN0RXQi1xVG55NzRxY1RnS1A4bWVWMjh1SDFtcEZDTk81YTVRdTRZN09vQTZKRkFGcGNTZA?oc=5",
+          "source": "Telef\u00f3nica",
+          "snippet": "Technological Leadership in the Age of AI: Eight Keys to Transforming Businesses, Talent, and Decision-Making&nbsp;&nbsp;Telef\u00f3nica",
+          "pub_date": "Thu, 22 Oct 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 9,
@@ -247,6 +247,13 @@
       "sub": "Imposter Syndrome & Leadership Psychology",
       "authors": "Samantha Frost, Caleb Hawkins & Rafa Loyo",
       "articles": [
+        {
+          "title": "Redirect imposter syndrome into self-assurance - SmartBrief",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWlSQ3p1c1lWT2t6OUJ2Qk82ZkdWUDJ3d2dZYUNnT3IxaFY5RDdENHk2QW9jV2tFcE85SUp6aE13SGtMajJGY2x3YW9DSUZSd0ttdkZSSmZFOTNnT3J1QmlITndrOTVjQ0ZDR0FqUnlueHVHWnhNWHJpTlFNcDdWQ3pzQm01em93NVE?oc=5",
+          "source": "SmartBrief",
+          "snippet": "Redirect imposter syndrome into self-assurance&nbsp;&nbsp;SmartBrief",
+          "pub_date": "Mon, 23 Nov 2026 21:15:50 GMT"
+        },
         {
           "title": "Women Travel Leaders Face Imposter Syndrome, Despite Dominating The Industry - Forbes",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeThKb2JyV0djX2Rjdlg3QmtrWEhGcW00Um9JUmtSU2hpWVotRTJmblZnc2dKMnAyckVFSjc5Z0s5MnRvNFFHZmJuY014amE5MGpYV0NlQ2lZVDk0WmdfV2l1RE90N0xNTGZqUk9sVWpQT1RNTFVwTms4ejJNSUdKTkJQVWV1bUthNzdMNl9ra3Z5TjV1NE5OMU05UktRVXI4N1dNb3ZFU2R6THNmcmxKTUhQNHhmN28?oc=5",
@@ -260,16 +267,9 @@
           "source": "Construction Dive",
           "snippet": "Construction\u2019s promotion structure breeds impostor syndrome&nbsp;&nbsp;Construction Dive",
           "pub_date": "Mon, 26 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Don\u2019t try to outgrow imposter syndrome. Put it to work. - Campaign US",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS0JPUmJPTk9IMzNvR21BSC03djE4MDZhVko0eFNpaDZnUzl4MnpTUTBfVFJacUZrNm8tNm5KYXdIUmtwR0FVN0trR2lwcHVFQ3ZIZlJORUJZcUo3VUtnOGhycm1pcmY3WGh5ckQxU1NrU1cyc01PbllsblhxSTAzUzA0bkRheUthNkhhSXl5Sjd1dw?oc=5",
-          "source": "Campaign US",
-          "snippet": "Don\u2019t try to outgrow imposter syndrome. Put it to work.&nbsp;&nbsp;Campaign US",
-          "pub_date": "Tue, 20 Oct 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     },
     {
       "chapter": 10,
@@ -285,21 +285,21 @@
           "pub_date": "Fri, 02 Oct 2026 07:00:00 GMT"
         },
         {
+          "title": "Nun Chai Talks: Youngsters Interact with \u2018Plan B Library\u2019 Founder at Waqar Knowledge Centre - Kashmir Convener",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1BTQzd0MFE4S3FUeTFOZDBSS3JpYjF3T0VVRC12eEFVVjU4NEkzQ196Ukl4ZnRRSi0wU1JLQ2tyNWZFRnptZjJ1Y3JiY1l3MGdTODdzT085UmVzbDRBY196eFJ4d0o4WW1IZ0FuSU9fVV9hcThfZEstTjhKR2ZlajFQVllndDlERmxocEJWS1YyUlVKbWFUX0tXdTJKUmNCUGVpQTdWT0JSenR4Q0NENlBtakZRR2dK?oc=5",
+          "source": "Kashmir Convener",
+          "snippet": "Nun Chai Talks: Youngsters Interact with \u2018Plan B Library\u2019 Founder at Waqar Knowledge Centre&nbsp;&nbsp;Kashmir Convener",
+          "pub_date": "Fri, 11 Dec 2026 13:03:25 GMT"
+        },
+        {
           "title": "20 Must-Read Books for Entrepreneurs This Year - US Chamber",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb1llUjNSOVpIdVZveks2YmtaRmwtUms2aXJzc3JqZWVTckZaS3MtMkFKWDQ1NkItWmN5Y1ZrUjNyZHRYOC03aFF1WXQydUVqdmJXRTB3X3VzakRFbnhDd0hueHFhcTRadi1SOXRqV2VGUQ?oc=5",
           "source": "US Chamber",
           "snippet": "20 Must-Read Books for Entrepreneurs This Year&nbsp;&nbsp;US Chamber",
           "pub_date": "Fri, 07 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Morgan Stanley on life after selling your business: a roadmap for entrepreneurs - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdnZpWG94aDF5el9jOUtxNWhVYlFXZ3FKejZHQkJEOTVVSmN2VE1COEtTb3lkTnJ1VENGTVoxWGUzOHhYdlJ4QUV6bW9IajBVTEQ2cm5vUWRST3pCcWlxXzNzNHNMQlRmSURudzZZbFNuWkx2YUZWakN5ME1mcVU0Rm9XcFdMOXQzNFo4?oc=5",
-          "source": "Fortune",
-          "snippet": "Morgan Stanley on life after selling your business: a roadmap for entrepreneurs&nbsp;&nbsp;Fortune",
-          "pub_date": "Fri, 26 Jun 2026 07:00:00 GMT"
         }
       ],
-      "scraped_at": "2026-12-11"
+      "scraped_at": "2026-12-12"
     }
   ]
 }
