@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T09:10:48.148435+00:00",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T05:25:07.224354+00:00",
+  "date": "2026-12-16",
   "chapters": [
     {
       "chapter": 1,
@@ -9,11 +9,11 @@
       "authors": "Katherine Slain",
       "articles": [
         {
-          "title": "AI scaling\u2019s paradox: accelerating & breaking confusing economy - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEk0MmxDU3hMSDJoOTVoRDByMERGVi1nT1oxdVZOaUdwR3ViUkNZdG1DZXA3M251X2l5bFpOckhCVXlWN0lSVkV3MFBIYXhSY0dqZkhWNTE5TngzN3VLQ1VrUmE4YjFYNWE1QkUzNEh1ZFJld3E0UGZYaFNnYmUybm9SdHNhREE?oc=5",
-          "source": "Fortune",
-          "snippet": "AI scaling\u2019s paradox: accelerating & breaking confusing economy&nbsp;&nbsp;Fortune",
-          "pub_date": "Fri, 11 Dec 2026 12:30:00 GMT"
+          "title": "Warren Thompson Talks Scaling Business Amid Corporate DEI Rollbacks - Black Enterprise",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzRweElCSG9JTnRJdjZlNnhnVXdBbDFWeEhHMFJkeFRxWnBYMi1VLU9USHVZcXZMQUJ4OEpxREJQMXZCcGNHN21sa09qeHFzd1haZnVETHhvYkNCdVZMa3ZRTm9LZjBrcXhoRzJ3QktqS1RKal9RYlVMVHc2dEFVYmp3b0t0eXZDRmttdFVEZUF4bkd4aGtqNG1B?oc=5",
+          "source": "Black Enterprise",
+          "snippet": "Warren Thompson Talks Scaling Business Amid Corporate DEI Rollbacks&nbsp;&nbsp;Black Enterprise",
+          "pub_date": "Tue, 15 Dec 2026 18:06:22 GMT"
         },
         {
           "title": "NioCorp Strengthens Executive Team in Preparation for Full-Scale Construction and Operations - NioCorp Developments Ltd.",
@@ -33,26 +33,26 @@
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "Most leaders think scaling a company is an operational problem. It is not. It is a leadership problem disguised as one.\n\nStanford's Graduate School of Business recently examined what happens when executives try to scale new capabilities across an organization without first doing the harder internal work. The pattern is consistent: the technology or system works, but the leadership layer breaks.\n\nHere is what that means for companies pushing past $50M:\n\nFirst, your leadership identity has to evolve before your org chart does. The instincts that got you to $50M will actively resist what $200M requires.\n\nSecond, decision-making authority has to be redistributed deliberately. Leaders who hold all the decisions become the ceiling.\n\nThird, the speed of your growth will expose every unresolved leadership gap you have been avoiding. Scale is not forgiving.\n\nThe companies that make it to $500M and beyond are not the ones with the best strategies on paper. They are the ones led by people who chose to grow themselves first.\n\nWhat leadership habit are you currently unwilling to give up that might be costing you more than you realize?",
+          "text": "Most leaders think scaling a company is an operational problem. It is not. It is a leadership problem disguised as one.\n\nWhen Stanford GSB recently examined what executives need to understand before scaling AI across their organizations, the core finding had nothing to do with technology. It had to do with whether leaders had built the internal capacity to absorb and direct change at speed. That is a leadership readiness question.\n\nHere is what that means for companies pushing past $50M:\n\n1. Your leadership style that worked at $20M will actively slow you down at $100M. The skills that got you here are not the skills that get you there.\n\n2. Scaling exposes every gap in your leadership team simultaneously. You do not get to fix them one at a time.\n\n3. The companies that scale cleanly are led by people who treat leadership development as a core business function, not a human resources afterthought.\n\nLeadership is not soft work. It is the highest-leverage activity in your company.\n\nWhat leadership behavior in your organization is quietly capping your growth?",
           "hashtags": [
             "#Leadership",
-            "#ScalingUp",
+            "#Scaling",
             "#BusinessGrowth"
           ]
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece from Stanford Graduate School of Business raises a critical point for any executive trying to scale new capabilities across a growing organization: understanding the leadership requirements before you scale matters more than the capability itself.\n\nAt Autobahn, we see this play out constantly with companies in the $50M to $500M range. Leaders invest heavily in systems, tools, and talent, then wonder why growth stalls. The gap is almost never the resource. It is the leadership structure surrounding it.\n\nScaling without first asking who is accountable, how decisions get made, and whether your leadership team is actually built for the next stage is how companies plateau.\n\nIf you are navigating this right now, this article is worth your time.\n\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxOYVhzWHYzT1VheXhTVGVNSHgtQlFMMHFPZHFoUmxYQTJ2SllrZG91d2trSW1UTHdBdmlhNVB6Q2FZeDVUSnRkWm1qaFRaN3ZDR2JvXzdtbkkwVF9rbXBwZ3QtWFp3ME92aXVESVRrY1RVUF9HWnp0ZUNJYktpN180aGx2OURxdm4wc0Z6UU1CeFdhVTFrLTloQ05wLWgwVThrNjZkZXBIMWNHcUkzc2tv?oc=5",
-          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVhzWHYzT1VheXhTVGVNSHgtQlFMMHFPZHFoUmxYQTJ2SllrZG91d2trSW1UTHdBdmlhNVB6Q2FZeDVUSnRkWm1qaFRaN3ZDR2JvXzdtbkkwVF9rbXBwZ3QtWFp3ME92aXVESVRrY1RVUF9HWnp0ZUNJYktpN180aGx2OURxdm4wc0Z6UU1CeFdhVTFrLTloQ05wLWgwVThrNjZkZXBIMWNHcUkzc2tv?oc=5"
+          "text": "A recent piece in Black Enterprise features Warren Thompson discussing how to scale a business while navigating the current wave of corporate DEI rollbacks. His perspective is worth paying attention to.\n\nHere is what stands out from an Autobahn lens: companies that scale successfully from $50M to $500M do not build strategy around the political moment. They build it around talent density, leadership depth, and the ability to attract people who perform at a high level regardless of which direction the external environment shifts.\n\nLeaders who are reactive to cultural headwinds lose strategic momentum. Leaders who stay anchored to what actually drives growth keep building.\n\nIf you are navigating how to lead through external noise while keeping your growth trajectory intact, this is worth a read.\n\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxNNzRweElCSG9JTnRJdjZlNnhnVXdBbDFWeEhHMFJkeFRxWnBYMi1VLU9USHVZcXZMQUJ4OEpxREJQMXZCcGNHN21sa09qeHFzd1haZnVETHhvYkNCdVZMa3ZRTm9LZjBrcXhoRzJ3QktqS1RKal9RYlVMVHc2dEFVYmp3b0t0eXZDRmttdFVEZUF4bkd4aGtqNG1B?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzRweElCSG9JTnRJdjZlNnhnVXdBbDFWeEhHMFJkeFRxWnBYMi1VLU9USHVZcXZMQUJ4OEpxREJQMXZCcGNHN21sa09qeHFzd1haZnVETHhvYkNCdVZMa3ZRTm9LZjBrcXhoRzJ3QktqS1RKal9RYlVMVHc2dEFVYmp3b0t0eXZDRmttdFVEZUF4bkd4aGtqNG1B?oc=5"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "Stanford's research on scaling organizations keeps circling back to a truth that Katherine Slain addresses head-on in Chapter 1 of our upcoming book, Rock Your Business.\n\nThe chapter is called Lead Like Lives Depend On It, and it opens with a premise that makes most executives uncomfortable: the leader is usually the reason growth stops.\n\nKatherine does not let leaders off the hook with frameworks or templates. She gets into the specific ways that leadership behavior, not market conditions or team performance, determines whether a company can truly scale.\n\nOne insight from that chapter that has stayed with us: the moment you start leading for comfort instead of clarity, you have already started limiting your company's ceiling.\n\nThere is a lot more where that came from.\n\nRock Your Business, available soon. Follow us for updates."
+          "text": "NioCorp just restructured its executive team specifically to prepare for full-scale construction and operations. That decision, made before the pressure arrived, is exactly the kind of leadership move most growing companies make too late.\n\nIn Chapter 1 of Rock Your Business, titled \"Lead Like Lives Depend On It,\" author Katherine Slain makes the case that leadership at scale is not an extension of what you have always done. It requires a fundamentally different posture, and the leaders who recognize that early are the ones who build companies that survive the transition from $50M to $500M.\n\nKatherine shares one insight that hits hard: the moment you stop treating leadership as your primary job and start treating it as one of your jobs, the ceiling appears.\n\nThere is a lot more where that came from.\n\nRock Your Business, available soon. Follow us for updates."
         },
-        "blog_hook": "Every scaling company eventually hits the same wall, and it is never the wall they expected. The product is working. The market is there. The team is in place. But growth stalls anyway. The reason, almost without exception, is that the leadership running the company was built for a smaller version of it. Here is what that actually looks like from the inside, and what to do before it costs you.",
-        "email_subject": "Your leadership is the ceiling"
+        "blog_hook": "The leadership style that built your $50M company is the same one that will stall it at $100M. That is not an indictment. It is just physics. Companies that successfully scale to $500M and beyond are almost always led by someone who recognized that moment, changed their behavior before they were forced to, and rebuilt their team around where the company was going, not where it had been.",
+        "email_subject": "Your leadership is capping your growth"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 2,
@@ -75,17 +75,17 @@
           "pub_date": "Thu, 30 Jul 2026 07:00:00 GMT"
         },
         {
-          "title": "Business Exit Strategies - J.P. Morgan Private Bank",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalJUT0c3NEFPTndZX08zeGN0dXVFOEJVcmVLRml0QUNjb2xXU3Nxd2ZjOW1mUVUtc0F6SDZ0M056b2Rpd21ZZWF6aVBpOHZESjRiMEtKYk13Sm52VTJJTzV5ZzhFVTE5LVVtcVN4aVpiUzJYUUEtclFONlM4S0NzS3owaFRDT3p6Z2NoZlhjSUh1QnhsWTkyT3pKQkJZR3YxWnZHSHpHTDQ3MEtSRDdBb1JDTVJrb1U?oc=5",
-          "source": "J.P. Morgan Private Bank",
-          "snippet": "Business Exit Strategies&nbsp;&nbsp;J.P. Morgan Private Bank",
-          "pub_date": "Fri, 03 Jul 2026 02:20:32 GMT"
+          "title": "How to Create an Exit Strategy for Your Business - US Chamber",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONERpMjFwUjkzVW8xLTRScUhVWTQ5VUFMS1R5cFY4c2p2eXYzZ3NYc0V0NUlaMmREUXM2N3VSaThYUjhERGNiSmhFTDB5TVBYNEhrOU9WSHRyYThWWUlUY2RYNlVFNkhvVGU4V3h1bXAtVzUwVVh0bG5FOWxmTUNJTTBJYjI?oc=5",
+          "source": "US Chamber",
+          "snippet": "How to Create an Exit Strategy for Your Business&nbsp;&nbsp;US Chamber",
+          "pub_date": "Tue, 03 Feb 2026 08:00:00 GMT"
         }
       ],
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "The best time to sell your business is never when you need to. Most founders wait too long, confuse revenue growth with valuation growth, and hand buyers all the leverage.\n\nEntrepreneur recently reported that three out of four founders regret selling within the first year. The number one reason is not the price. It is the lack of preparation before the deal.\n\nHere is what leaders scaling past $50M need to understand:\n\n1. Your multiple is built years before you go to market. EBITDA margins, customer concentration, and management depth all determine what a buyer will pay before they ever open your financials.\n\n2. Strategic buyers and financial buyers value your business differently. Knowing which type you are targeting changes how you tell your story.\n\n3. Optionality is leverage. Companies that can credibly walk away from a deal consistently close better ones.\n\nYou do not control the market. You do control how prepared you are when the market moves.\n\nSo the real question is: are you building a business that is attractive to buyers, or just one that is attractive to you?",
+          "text": "Most founders wait too long to think about their exit. By the time they're ready to sell, they've already left millions on the table.\n\nHere's the reality: your multiple is built years before you ever sit across from a buyer. And according to research from Silicon Valley Bank, timing the market is far less important than the internal readiness of the business itself. Sellers who struggle post-close usually didn't lack a good offer. They lacked preparation.\n\nThree things $50M+ leaders should be doing right now:\n\n1. Know your EBITDA adjustments cold. Buyers will find every weakness. You should find them first.\n\n2. Build a business that runs without you. Owner dependency is a multiple-killer every time.\n\n3. Understand what buyers in your sector are actually paying for. Revenue quality beats revenue size in almost every deal.\n\nThe founders who walk away with the best outcomes treated their exit as a strategic initiative, not a transaction.\n\nWhat's the one thing in your business that you know would make a buyer nervous?",
           "hashtags": [
             "#MergersAndAcquisitions",
             "#BusinessValuation",
@@ -94,17 +94,17 @@
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece from J.P. Morgan Private Bank on business exit strategies makes one thing clear: founders who treat an exit as a finish line instead of a destination they plan toward systematically leave money on the table.\n\nAt Autobahn Consultants, we see this repeatedly with companies in the $50M to $500M range. The mechanics of an exit are not the hard part. The hard part is knowing what your business is actually worth to an outside buyer versus what you believe it is worth, and then closing that gap before you go to market.\n\nThat gap is where value is created or destroyed.\n\nIf you are a business leader thinking about an exit in the next three to five years, start the work now. The decisions you make at $50M determine the multiple you command at the table.\n\nRead the full piece here: https://news.google.com/rss/articles/CBMitwFBVV95cUxOalJUT0c3NEFPTndZX08zeGN0dXVFOEJVcmVLRml0QUNjb2xXU3Nxd2ZjOW1mUVUtc0F6SDZ0M056b2Rpd21ZZWF6aVBpOHZESjRiMEtKYk13Sm52VTJJTzV5ZzhFVTE5LVVtcVN4aVpiUzJYUUEtclFONlM4S0NzS3owaFRDT3p6Z2NoZlhjSUh1QnhsWTkyT3pKQkJZR3YxWnZHSHpHTDQ3MEtSRDdBb1JDTVJrb1U",
-          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalJUT0c3NEFPTndZX08zeGN0dXVFOEJVcmVLRml0QUNjb2xXU3Nxd2ZjOW1mUVUtc0F6SDZ0M056b2Rpd21ZZWF6aVBpOHZESjRiMEtKYk13Sm52VTJJTzV5ZzhFVTE5LVVtcVN4aVpiUzJYUUEtclFONlM4S0NzS3owaFRDT3p6Z2NoZlhjSUh1QnhsWTkyT3pKQkJZR3YxWnZHSHpHTDQ3MEtSRDdBb1JDTVJrb1U"
+          "text": "A recent piece in Entrepreneur revealed something worth sitting with: roughly 75% of founders report regret within a year of selling their business.\n\nThat number is not about bad deals. It is about founders who optimized purely for price and never defined what a successful outcome actually looked like beyond the wire transfer.\n\nAt Autobahn, we see this pattern in scaling companies constantly. Leaders spend years building, then sprint through the exit process without aligning on legacy, team continuity, or personal identity after the close.\n\nThe companies that exit well treat the process as a full strategic chapter, not a finish line.\n\nIf you are leading a $50M+ business and have not had a serious conversation about what you want your exit to deliver beyond the number, now is the time to start.\n\nRead the full article here: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3AyQ1laMWg4RFBmUUNfa1RsZXh0YUdxLXAyOEhlVlFiZzBkM1M2azVCbmtYUHpOZkh5SlpibFUxWmtsOGpEUkRHaHhhZEtEODJQUF8tN1RadUhUd1FBaVA1akZlSTRrRHB1cnZuMExrQ1YtNXVUQnl5cERTVVctY1pfRjZWcHhhNmtYOG1VRHZ0UEFfb1U1Wlh3TzBHd3c0V0RObWE0bmhlaTdGcGFQaDJ2LWRPQVJ0SUk1SHBLQlhnQTE2Rmtya2JySHlKb0RScEhLTExhN000NzdBaXo1UWNPelJuWDVmbGQ0RA",
+          "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3AyQ1laMWg4RFBmUUNfa1RsZXh0YUdxLXAyOEhlVlFiZzBkM1M2azVCbmtYUHpOZkh5SlpibFUxWmtsOGpEUkRHaHhhZEtEODJQUF8tN1RadUhUd1FBaVA1akZlSTRrRHB1cnZuMExrQ1YtNXVUQnl5cERTVVctY1pfRjZWcHhhNmtYOG1VRHZ0UEFfb1U5Wlh3TzBHd3c4V0RObWE4bmhlaTdGcGFQaDJ2LWRPQVJ0SUk5SHBLQlhnQTE2Rmtya2JySHlKb0RScEhLTExhN000NzdBaXo5UWNPelJuWDVmbGQ4RA"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "New research from Entrepreneur found that 75% of founders regret selling their business within a year. Most of that regret traces back to one thing: they did not understand how their multiple was calculated or how to influence it before they went to market.\n\nThis is exactly what Chapter 2 of our upcoming book, Rock Your Business, was written to address. The chapter is titled Maximize Your Multiple to Achieve Your Exit, authored by Paul Belair and George Hohman, two practitioners who have lived on both sides of these deals.\n\nThey lay out a clear framework for how scaling companies can deliberately build enterprise value, not just revenue, so that when the moment comes, you are negotiating from strength rather than scrambling to justify your number.\n\nOne insight they share: the variables that move your multiple most are rarely the ones founders spend their time on.\n\nRock Your Business, available soon. Follow us for updates."
+          "text": "The US Chamber recently published a solid primer on building an exit strategy. It covers the basics well. But for leaders running $50M+ businesses, the basics are not the problem.\n\nThe real challenge is understanding how every operational and financial decision you make today is either expanding or compressing your valuation multiple when it counts most.\n\nThat is exactly what Chapter 2 of our upcoming book tackles head-on. Titled 'Maximize Your Multiple to Achieve Your Exit,' and authored by Paul Belair and George Hohman, the chapter gives scaling company leaders a concrete framework for identifying the specific levers that move their multiple before they ever engage a buyer.\n\nOne thing Paul and George make clear: buyers pay a premium for businesses that look inevitable, not just profitable.\n\nRock Your Business -- available soon. Follow us for updates."
         },
-        "blog_hook": "Three out of four founders regret selling their business. Not because they got a bad offer, but because they never understood what actually drives their multiple. For companies between $50M and $500M, the gap between what a business is worth and what a buyer will pay for it is not a mystery. It is a preparation problem. Here is how to close it.",
-        "email_subject": "Why founders regret the sale"
+        "blog_hook": "Three out of four founders regret selling within the first year. The deals were not bad. The preparation was. For companies scaling past $50M, exit value is not determined at the negotiating table. It is determined in the two to three years before you ever make the call. Here is what the most successful exits have in common.",
+        "email_subject": "Why your exit multiple is set years early"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 3,
@@ -137,26 +137,26 @@
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "Most strategic plans fail not because the strategy was wrong, but because execution was treated as someone else's problem.\n\nResearch consistently shows that organizations mistake the act of planning for the work of execution. When planning becomes a routine calendar event rather than a living operational discipline, the gap between strategy and results widens every quarter.\n\nHere is what leaders scaling past $50M need to understand:\n\n1. Strategy without an owner is a document, not a direction. Every initiative needs a single accountable person, not a committee.\n\n2. Quarterly reviews that ask 'did we hit the number' are not execution. Real execution reviews ask 'what did we learn and what changes right now.'\n\n3. The companies that scale fastest are the ones where frontline managers can explain the company's top three priorities without looking anything up.\n\nPlanning is thinking. Execution is behavior. You cannot schedule your way to growth.\n\nHow often does your leadership team confuse completing the planning cycle with actually executing the plan?",
+          "text": "Most strategic plans fail not because the strategy is wrong, but because execution was never actually designed.\n\nLeaders at growing companies spend weeks in off-sites building beautiful plans, then hand them to managers who have no shared language for how to make decisions under pressure. The plan sits in a deck. The quarter moves fast. And by month three, everyone is back to fighting fires.\n\nResearch from Associations Now confirms what we see constantly with scaling businesses: when strategic planning becomes a routine ritual rather than a living system, execution breaks down almost every time.\n\nIf you are running a $50M or larger business, here is what actually matters:\n\n1. Your team needs to know which decisions they can make without you.\n2. Priorities must be visible, ranked, and revisited more than once a year.\n3. Strategy and operations must share the same calendar, not compete for attention.\n\nThe plan is not the work. Building the team and systems that execute it is.\n\nWhat does your current process for reviewing strategic progress actually look like in practice?",
           "hashtags": [
             "#StrategicPlanning",
-            "#BusinessGrowth",
-            "#ExecutionExcellence"
+            "#BusinessExecution",
+            "#ScalingBusiness"
           ]
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece in Associations Now makes a point that scaling companies cannot afford to ignore: when strategic planning becomes a ritual, execution suffers.\n\nThis is exactly what we see with businesses in the $50M to $500M range. The planning process gets refined and polished over the years, the offsite gets booked, the slides get built, and then nothing meaningfully changes in how people work on Monday morning.\n\nAt Autobahn, we work with leadership teams to close that gap. The plan is not the destination. The decisions and behaviors that follow the plan are what actually move the business.\n\nIf your team can produce a great strategic plan but struggles to point to what changed because of it, that is worth a hard conversation.\n\nRead the full article here: https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVRDYk1hV3JSUTNXQlFEalIyVFJoR3RkQkQxbHpNM19wN1FQUFZYNVlSV1h1YVJzdGl4VUFJQlVRYXVFQ3JPMHN1c3ZqQ2NvSXNCSmJneUZXa2VrSVI1RFJGNnF5aXE4OXZGcG5VZk1hTFkzX2MycE5GNzZTYVJGZjJJVXZsNk5zOW1JRWI2RFhsT2JYTDUxZ0RlOW1BQ1U",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVRDYk1hV3JSUTNXQlFEalIyVFJoR3RkQkQxbHpNM19wN1FQUFZYNVlSV1h1YVJzdGl4VUFJQlVRYXVFQ3JPMHN1c3ZqQ2NvSXNCSmJneUZXa2VrSVI1RFJGNnF5aXE4OXZGcG5VZk1hTFkzX2MycE5GNzZTYVJGZjJJVXZsNk5zOW1JRWI2RFhsT2JYTDUxZ0RlOW1BQ1U"
+          "text": "A recent piece in The Detroit News covered how Rhythm Systems has extended its AI tool to move beyond strategic guidance and now generate actual deliverables for teams.\n\nThis is worth paying attention to if you are scaling past $50M.\n\nThe gap between strategy and execution is not an ideas problem. It is a throughput problem. Leaders know what needs to happen. They just lack the systems and bandwidth to consistently turn direction into done.\n\nAI tools that help teams produce outputs, not just advice, are starting to close that gap in a real way. The companies that build execution muscle now, with or without AI support, will be the ones that compound growth instead of stalling at the next inflection point.\n\nRead the full article here and think about where your own execution bottlenecks live:\nhttps://news.google.com/rss/articles/CBMizgFBVV95cUxPdElJVlRCQ01LYTJqR01MZHlFcmpmaXk3WDFTaFJLeENRTjk0Y1VrcEdwaHlhZVlqdVFZOUpfVjJwLUJ0NlBZSEhqOTYtT1BwaXp1c0NuMWd6VFlCemtKaWZRemlNVThnVlladTA1OWd2aTk4SU1PaXZUemNOM0xiUXhuc1BGQkVrbThYaTZwVnhCUUR5bkZkQi1FTTFwN3d4enM0SVFub21rc3d5c1ZvSVRHVjBrTGVwVnZxdklaMlJGb0lmcEhkcVhTZlRqUQ",
+          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdElJVlRCQ01LYTJqR01MZHlFcmpmaXk3WDFTaFJLeENRTjk0Y1VrcEdwaHlhZVlqdVFZOUpfVjJwLUJ0NlBZSEhqOTYtT1BwaXp1c0NuMWd6VFlCemtKaWZRemlNVThnVlladTA1OWd2aTk4SU1PaXZUemNOM0xiUXhuc1BGQkVrbThYaTZwVnhCUUR5bkZkQi1FTTFwN3d4enM0SVFub21rc3d5c1ZvSVRHVjBrTGVwVnZxdklaMlJGb0lmcEhkcVhTZlRqUQ"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "Strategic planning that never becomes execution is just expensive wishful thinking.\n\nIn Chapter 3 of Rock Your Business, 'What We Learned Selling Fish Food and Nike Shoes,' authors Rafa Loyo and Jim Randall draw on hard-won experience across wildly different industries to show why so many growth-stage companies stall out not from bad ideas, but from the space between the plan and the work.\n\nOne of the sharpest insights in the chapter is about how leaders often optimize for the quality of the plan when they should be obsessing over the quality of the decisions that follow it. The industry almost does not matter. That gap shows up the same way every time.\n\nIf your company is navigating the road from $50M toward $500M, this chapter is going to feel uncomfortably familiar in the best possible way.\n\nRock Your Business \u2014 available soon. Follow us for updates."
+          "text": "Strategic planning only works if the people responsible for execution actually trust the process.\n\nThat sounds simple. It is not.\n\nIn Chapter 3 of Rock Your Business, titled 'What We Learned Selling Fish Food and Nike Shoes,' authors Rafa Loyo and Jim Randall share what they discovered about building real execution discipline inside companies at very different stages and in very different industries.\n\nThe through line? The businesses that scaled did not have better strategies. They had better habits around how they reviewed, adjusted, and committed to their priorities as a team.\n\nOne insight from the chapter that stands out: the kind of accountability that actually drives growth looks nothing like the accountability most leadership teams think they are practicing.\n\nRock Your Business, available soon. Follow us for updates."
         },
-        "blog_hook": "Most leadership teams at $50M companies have learned to plan. What they have not learned is that planning and execution are entirely different disciplines requiring different habits, different owners, and different conversations. The organizations that scale to $500M and beyond are not better at strategy. They are relentless at the unglamorous work that happens after the offsite ends.",
-        "email_subject": "Your strategy isn't the problem. This is."
+        "blog_hook": "Most growing companies do not have a strategy problem. They have an execution gap. Plans get written, priorities get set, and then real life takes over. By the time the next planning cycle rolls around, the last plan is a memory. The businesses that break through $100M and keep climbing are the ones that treat execution as a system, not a follow-up item.",
+        "email_subject": "Your strategy isn't the problem"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 4,
@@ -172,24 +172,24 @@
           "pub_date": "Fri, 11 Sep 2026 07:00:00 GMT"
         },
         {
+          "title": "The surprising economics of B2B growth: The new survival threshold\u2014and what it takes to thrive - McKinsey & Company",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF9ESENPR051cXUxeXhTRWdnZlNlSnVFb09xUE9tcHVhYmZwVUJSSnhnVFVuZHl5YXp1UDZseHBVaEFwTW04TFBSYUZFczVpUUJWRzhKVDd6b05ycDd6emR0bFlhbUhDUlhKakRnVGVyYTNoRjk0Ti1wZDR0RUd6cmZldHdfWDFLU3VjWHBib1NPVlY4NmRqZEdkajg4WVZOWVljaVZVVmRPdDVXcXB3a1dYSlZrSHM1MUxXS0pjWGRtdTcweHVNXy04a01fcVNza1E5TzctSGhyMkVwSEFXenRQcnVUSUdLd3VqbGszLWZtUVNKQ2phZk13ckNIbC1f?oc=5",
+          "source": "McKinsey & Company",
+          "snippet": "The surprising economics of B2B growth: The new survival threshold\u2014and what it takes to thrive&nbsp;&nbsp;McKinsey & Company",
+          "pub_date": "Thu, 28 May 2026 07:00:00 GMT"
+        },
+        {
           "title": "AI Won\u2019t Transform Your Go-to-Market Until You Transform the Work - Bain & Company",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeGV5Vmk4UVFrU3FZc19qNmhLSjZVNzktWkFTYVJJV3pYd2g2VXdFakpTRWdDXzBrNUJ3T0NMakJ0QVo3Vmk1N1BrcHY4UWl3b1c5QUZrY1NlSzlrd1RJQjI5cUs3LUdVTUV4TzJDdmRyMnc4eTQ2UVpJX1diYXNNakRKZTBNTHVKT1FnTGpxaHFDZ1cxS1RPSG1RX0VKWmVyUnhVQnd0MnExTy1nUWwwRzF2NXdPQmNJaWc?oc=5",
           "source": "Bain & Company",
           "snippet": "AI Won\u2019t Transform Your Go-to-Market Until You Transform the Work&nbsp;&nbsp;Bain & Company",
           "pub_date": "Mon, 30 Mar 2026 07:00:00 GMT"
-        },
-        {
-          "title": "What the 2026 ABM Benchmark Survey Reveals About B2B Growth Strategy - Demand Gen Report",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHJaQmMtWk55NUZwQnd6Z2xiLVd0a01OeE1GT3pPdGliM2wyTnBxdkhYRW84UWZxQW9kM3NzOF9EU2N4djdlaGRnZXZvRWRPSXY5TFhiWlo1T1hHcThLUFJXMVdFcW1tSWVKMTFzSmF6elh1YXBlQnVNUW1GRk5SaDdRQ1VQdnFpcm1YUERXbGh4Q2c3MzNKREFCMlp5d1ZzM01RNWZEY1VBOE84a1BqWTl3WjA?oc=5",
-          "source": "Demand Gen Report",
-          "snippet": "What the 2026 ABM Benchmark Survey Reveals About B2B Growth Strategy&nbsp;&nbsp;Demand Gen Report",
-          "pub_date": "Thu, 18 Jun 2026 07:00:00 GMT"
         }
       ],
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "Most $50M companies don't have a sales strategy. They have a sales habit.\n\nThere's a difference. A habit is what your team does because it worked before. A strategy is a deliberate system built around how your buyers actually make decisions today.\n\nForrester's research on B2B buying groups makes this painfully clear: the average B2B purchase now involves multiple stakeholders across multiple functions. If your sales motion is still built around one champion and a handshake, you are not competing. You are donating pipeline to competitors who figured this out.\n\nHere's what that means for leaders running $50M to $500M businesses:\n\n1. Your sales process needs to map to a buying group, not a single contact.\n2. Marketing, sales, and customer success must operate from one shared revenue playbook.\n3. Without that alignment, every day you go to market is an expensive experiment with no repeatable outcome.\n\nThe companies that scale past $100M are not the ones with the best salespeople. They are the ones with the best system.\n\nWhat does your current sales strategy actually look like on paper?",
+          "text": "Most companies above $50M in revenue don't have a sales strategy. They have a sales habit.\n\nThere's a difference. A habit is what your team does because it worked before. A strategy is a deliberate plan built around how your buyers actually make decisions today.\n\nRecent research from Forrester makes this painfully clear: B2B buying decisions are no longer made by one person. They're made by groups, and that means your sales motion needs to align every function, not just the sales team, around a shared approach to winning deals.\n\nHere's what that means practically for leaders scaling past $50M:\n\n1. Your marketing, sales, and customer success teams need a shared definition of what a good opportunity looks like.\n2. Consensus-building inside the buyer's organization is now part of your sales process, not a nice-to-have.\n3. If your strategy isn't written down and reviewed regularly, it isn't a strategy.\n\nSo here's the real question: If your top salesperson left tomorrow, would your revenue follow them out the door?",
           "hashtags": [
             "#SalesStrategy",
             "#B2BGrowth",
@@ -198,17 +198,17 @@
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece in Forrester lays out something scaling companies can no longer ignore: B2B buyers don't move as individuals anymore. Buying decisions are made by groups, and winning those deals requires every function in your business pulling in the same direction.\n\nAt Autobahn, we see this play out constantly with companies in the $50M to $200M range. Sales is chasing one contact, marketing is running campaigns to a different audience entirely, and leadership wonders why the pipeline looks healthy but revenue is flat.\n\nThe fix is not a new CRM. It is a real, written sales strategy that every revenue-facing team is actually aligned to.\n\nIf your teams are not operating from a single go-to-market playbook, you are not competing at full strength. Read the full Forrester piece here and ask yourself where the gaps are in your own organization.\n\nhttps://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1pUM0NrWFBscEZOMjZWemNMZ19MVXM4TUo4X0RyN1FHdXAxcXlqdEJlUUVRNmhLUTJTTkN1ZEhKZlUxek95OGZseGF3XzZYdGRqV3phZjN0U0o3NUdJb2tjUXY0eVZQV09IWjU3Sk4wSGNHX3h0NDNOSEhkOEtRcTExS3ZDOEFhTU9wWjJUVEsta1ZsU2NPQ1JibG5tNnZPX1dtU05ZMHdvNVBBaTkzejlWLVdVSldadk9VZTNoT2tycjY0QXY3OQ",
-          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1pUM0NrWFBscEZOMjZWemNMZ19MVXM4TUo4X0RyN1FHdXAxcXlqdEJlUUVRNmhLUTJTTkN1ZEhKZlUxek95OGZseGF3XzZYdGRqV3phZjN0U0o3NUdJb2tjUXY0eVZQV09IWjU3Sk4wSGNHX3h0NDNOSEhkOEtRcTExS3ZDOEFhTU9wWjJUVEsta1ZsU2NPQ1JibG5tNnZPX1dtU05ZMHdvNVBBaTkzejlWLVdVSldadk9VZTNoT2tycjY0QXY3OQ"
+          "text": "A recent piece from McKinsey on the economics of B2B growth should be required reading for anyone running a company in the $50M to $500M range.\n\nThe finding that stood out: the threshold required just to survive as a B2B business has risen significantly, and the gap between companies that grow with intention versus those that coast on momentum is widening fast.\n\nAt Autobahn, we see this play out constantly. Companies that scaled to $50M often did it by outworking the competition. Getting to $500M requires outthinking them. That means a real sales strategy, not an inherited playbook from five years ago.\n\nIf your growth plan is mostly hope and hustle, this article is worth your time.\n\nhttps://news.google.com/rss/articles/CBMigAJBVV95cUxNSF9ESENPR051cXUxeXhTRWdnZlNlSnVFb09xUE9tcHVhYmZwVUJSSnhnVFVuZHl5YXp1UDZseHBVaEFwTW04TFBSYUZFczVpUUJWRzhKVDd6b05ycDd6emR0bFlhbUhDUlhKakRnVGVyYTNoRjk0Ti1wZDR0RUd6cmZldHdfWDFLU3VjWHBib1NPVlY4NmRqZEdkajg4WVZOWVljaVZVVmRPdDVXcXB3a1dYSlZrSHM1MUxXS0pjWGRtdTcweHVNXy04a01fcVNza1E5TzctSGhyMkVwSEFXenRQcnVUSUdLd3VqbGszLWZtUVNKQ2phZk13ckNIbC1f",
+          "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF9ESENPR051cXUxeXhTRWdnZlNlSnVFb09xUE9tcHVhYmZwVUJSSnhnVFVuZHl5YXp1UDZseHBVaEFwTW04TFBSYUZFczVpUUJWRzhKVDd6b05ycDd6emR0bFlhbUhDUlhKakRnVGVyYTNoRjk0Ti1wZDR0RUd6cmZldHdfWDFLU3VjWHBib1NPVlY4NmRqZEdkajg4WVZOWVljaVZVVmRPdDVXcXB3a1dYSlZrSHM1MUxXS0pjWGRtdTcweHVNXy04a01fcVNza1E5TzctSGhyMkVwSEFXenRQcnVUSUdLd3VqbGszLWZtUVNKQ2phZk13ckNIbC1f"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "Forrester's latest research confirms what Deb and Brandon wrote in Chapter 4 of Rock Your Business: Every Day Without a Real Sales Strategy is a Donation.\n\nB2B buying decisions are no longer made by one person. They are made by groups. And if your sales motion is not designed around that reality, you are leaving revenue on the table every single day.\n\nWhat Deb and Brandon unpack in this chapter is not a framework for closing deals faster. It is a blueprint for building a sales strategy that actually maps to how your best customers make decisions, so your team stops relying on heroics and starts executing a repeatable system.\n\nOne thing they make clear: having good salespeople is not the same as having a strategy. And at $50M and beyond, that distinction will determine whether you scale or stall.\n\nRock Your Business, by Jonathan Slain and Katherine Slain, available soon. Follow us for updates."
+          "text": "Bain recently made the case that AI won't fix your go-to-market until you fix the underlying work. We couldn't agree more, and it connects directly to something Deb and Brandon tackle head-on in Chapter 4 of our upcoming book.\n\nThe chapter is called 'Every Day Without a Real Sales Strategy is a Donation.' That title is not an exaggeration.\n\nWhat Deb and Brandon found working with companies in the $50M to $500M range is that most of them are leaving real revenue on the table, not because of bad salespeople, but because there is no coherent strategy behind the motion. Technology and AI just accelerate whatever system you already have, good or bad.\n\nBefore you automate your sales process, you need to actually have one.\n\nRock Your Business, by Jonathan Slain and Katherine Slain, available soon. Follow us for updates."
         },
-        "blog_hook": "If your company is doing $50M or more in revenue and your sales strategy lives inside the heads of your top two reps, you do not have a strategy. You have a liability. Research from Forrester confirms that B2B buying has fundamentally shifted toward group decisions, and the companies scaling past $100M are the ones who built their entire go-to-market motion around that reality. Here is what that actually requires.",
-        "email_subject": "Your sales habit is not a strategy"
+        "blog_hook": "If your company is doing $50M or more in revenue and your sales strategy lives inside the heads of two or three top performers, you don't have a strategy. You have a liability. New research from Forrester and McKinsey confirms what we see on the ground every day: the rules of B2B growth have changed, and the companies scaling past $500M are the ones who figured that out before it cost them.",
+        "email_subject": "Your sales habit isn't a strategy"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 5,
@@ -224,24 +224,24 @@
           "pub_date": "Tue, 17 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Anthropic CEO Dario Amodei spends up to 40% of his time building company culture - Storyboard18",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeVJRNEpLTERIWF9xeFhTVDlKdmRYWDdhdENKbU1ncnd0MlFUMjBRLUZDMm8xUXhtWU5uWk9sYTdHTFl4eW14RW5OWlI5ZzVKQmpvbURfVUQtRFYzRnpPTFJtd1BESkM3UEFvbnJlYlo1bTFsWkJrTnRNSUNyTDMycTBPbXpwYzVaM1pfakcxeHU0bmdCa3VhTW5fdFhqMzcyTXVRbElPQndkbl9HODBvTkdSdXU5b3JMTkN0RTlSR2d4a3h2SjJBbGNlMjVkYTMt0gHWAUFVX3lxTE5xVFJiT05jcE1DWXpRZlBsTU14M1h4ZWhCQWpyMUpXVEJKTFdFZS1sZnVzUW15Zm9fSnFXQjVlYURrOHZTa0VWZlpTMVQzcWdMUlp6Q1Z3blA0S3hYQ1NwT0VPZW9XMGhZOHNnd05idV9pTGNCU0pFbFBaOXJnZkVnd0dnRGtkU0MwcG8tLWh0clVfTEp1UEp5RHBiam1kMlhjTFBRUElJTlFCczNGOWZsOGk3bXIzVEdmMVB2SUZlMG5ZVGNaQXFlZjlZbjNfRkVaRUpOcUE?oc=5",
-          "source": "Storyboard18",
-          "snippet": "Anthropic CEO Dario Amodei spends up to 40% of his time building company culture&nbsp;&nbsp;Storyboard18",
-          "pub_date": "Sun, 18 Oct 2026 07:00:00 GMT"
-        },
-        {
           "title": "Ulta\u2019s CMO on blending brand building and omnichannel marketing - Marketing Dive",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlFnSEozTXJJdnl5aWFJQTFGR0tkcnhrUnUyOTNZNlIwcHZiLWFnbm0tQ0FWZEZCTWZvdUFQeEFvQkIwOHdpMmZBR3I5WmNjRmFYb0xJMGhQWmJHYUdWUVdyWndOWTYwR1ZQQ2E4V1dMV2NrT0hpRzNaU1VKdUdoZHMwSFB4SlhYTkZKZ2hDdEdsSkJ6TW91UTZTWlNGaGVmcUE?oc=5",
           "source": "Marketing Dive",
           "snippet": "Ulta\u2019s CMO on blending brand building and omnichannel marketing&nbsp;&nbsp;Marketing Dive",
           "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Why JBL is building marketing around culture not campaigns - Brand Innovators",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXpYamE0dkF6MWVkcEkwUHlnSHk5bUtIbmV4ZTlDNEk3MEpURWZDdUo5b1Q4aTMtZkIzUy1scXU3VEJUREY2Vks0NjFGV0s2QXYtejBPMm93NlRrSC00MHRSdlpQcnJqeW00akp4eFRLeTZwRGxOV1BEQmR0eEpoVXB0cFpPaUhVeTBtU3E3WGxfZw?oc=5",
+          "source": "Brand Innovators",
+          "snippet": "Why JBL is building marketing around culture not campaigns&nbsp;&nbsp;Brand Innovators",
+          "pub_date": "Wed, 08 Apr 2026 07:00:00 GMT"
         }
       ],
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "Most companies at the $50M mark are not underfunding their marketing. They are underthinking their brand.\n\nBrand is not your logo, your color palette, or your tagline. It is the feeling someone gets when they walk into a room and your company's name comes up. It is visceral. It is either working or it is not.\n\nUlta Beauty's CMO recently addressed how the company ties brand identity directly to its omnichannel experience, treating every customer touchpoint as an extension of the brand itself. That is not a marketing department decision. That is a leadership decision.\n\nHere is what scaling companies consistently get wrong:\n\n1. Brand strategy is delegated down instead of owned at the top.\n2. Consistency gets sacrificed for speed as the company grows.\n3. Leaders confuse marketing spend with brand investment.\n\nIf your brand were a smell, would your customers recognize it in a crowded room? Or would it get lost?\n\nWhat does your brand actually communicate when no one from your company is in the room to explain it?",
+          "text": "Your brand is not your logo. It is not your tagline. It is the feeling someone gets when they walk away from any interaction with your company.\n\nMost $50M+ businesses underinvest in brand because they cannot tie it directly to a quarterly number. That is a mistake that compounds over time.\n\nJBL recently made a deliberate shift away from campaign-driven marketing toward building around culture. The result is a brand that earns attention rather than buying it. That distinction matters more as paid media costs continue to rise.\n\nHere is what scaling companies miss:\n\nFirst, brand is a moat. When your product or price gets matched, perception is what keeps customers.\n\nSecond, your internal culture and your external brand are the same thing. Misalignment between the two is something customers smell immediately.\n\nThird, campaigns are tactics. Brand is a system. Building one requires longer time horizons than most growth-stage companies are comfortable with.\n\nSo here is the question worth sitting with: If your company disappeared tomorrow, would your customers feel the loss or just find a replacement?",
           "hashtags": [
             "#BrandStrategy",
             "#ScalingBusiness",
@@ -250,17 +250,17 @@
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece in Marketing Dive profiled Ulta Beauty's CMO and her approach to blending brand building with omnichannel marketing. The core idea: brand consistency has to live across every channel simultaneously, not sequentially.\n\nFor companies scaling past $50M, this is a critical inflection point. As you add sales channels, regional markets, and new customer segments, brand dilution becomes a real operational risk, not just a creative concern.\n\nAt Autobahn, we see this pattern often. Growth creates noise. Noise erodes brand clarity. And eroded brand clarity slows the next phase of growth.\n\nThe fix is not more marketing spend. It is building brand governance into your scaling infrastructure before you need it.\n\nRead the full piece and think about where your brand lives versus where your customers actually are.\n\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxPRlFnSEozTXJJdnl5aWFJQTFGR0tkcnhrUnUyOTNZNlIwcHZiLWFnbm0tQ0FWZEZCTWZvdUFQeEFvQkIwOHdpMmZBR3I5WmNjRmFYb0xJMGhQWmJHYUdWUVdyWndOWTYwR1ZQQ2E4V1dMV2NrT0hpRzNaU1VKdUdoZHMwSFB4SlhYTkZKZ2hDdEdsSkJ6TW91UTZTWlNGaGVmcUE",
+          "text": "A recent piece in Marketing Dive on Ulta's CMO caught our attention for one reason: she is not choosing between brand building and performance marketing. She is integrating both across every channel her customers touch.\n\nThat is exactly the challenge scaling companies face between $50M and $500M. You cannot afford to run brand and demand as separate conversations. When they operate in silos, you end up with campaigns that convert but do not compound.\n\nFor growth-stage leaders, the takeaway is straightforward. Your omnichannel presence is not a media problem. It is a brand consistency problem. Fix the foundation first, then scale the spend.\n\nIf you are building a marketing function that needs to work harder as you grow, this one is worth your time.\n\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxPRlFnSEozTXJJdnl5aWFJQTFGR0tkcnhrUnUyOTNZNlIwcHZiLWFnbm0tQ0FWZEZCTWZvdUFQeEFvQkIwOHdpMmZBR3I5WmNjRmFYb0xJMGhQWmJHYUdWUVdyWndOWTYwR1ZQQ2E4V1dMV2NrT0hpRzNaU1VKdUdoZHMwSFB4SlhYTkZKZ2hDdEdsSkJ6TW91UTZTWlNGaGVmcUE",
           "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlFnSEozTXJJdnl5aWFJQTFGR0tkcnhrUnUyOTNZNlIwcHZiLWFnbm0tQ0FWZEZCTWZvdUFQeEFvQkIwOHdpMmZBR3I5WmNjRmFYb0xJMGhQWmJHYUdWUVdyWndOWTYwR1ZQQ2E4V1dMV2NrT0hpRzNaU1VKdUdoZHMwSFB4SlhYTkZKZ2hDdEdsSkJ6TW91UTZTWlNGaGVmcUE"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "What does your marketing smell like?\n\nThat is not a trick question. It is the opening challenge in Chapter 5 of our upcoming book, Rock Your Business: Navigating the Road from $50 Million to $500 Million and Beyond.\n\nChapter 5, authored by Kayli Simpson and Yasmin West, tackles something most scaling companies avoid: the gap between what leaders think their brand communicates and what customers actually experience.\n\nAs Ulta Beauty's CMO recently illustrated, brand is not a campaign. It is a system. And at scale, systems either reinforce your identity or quietly undermine it.\n\nKayli and Yasmin lay out a framework for diagnosing your brand's real-world impact before growth exposes the cracks. One early insight: the companies that struggle most with brand at scale are often the ones that never defined it precisely when they were smaller.\n\nRock Your Business \u2014 available soon. Follow us for updates."
+          "text": "JBL stopped organizing their marketing around campaigns and started organizing it around culture. That shift sounds simple. It is not.\n\nChapter 5 of our upcoming book, Rock Your Business, is titled 'What Does Your Marketing Smell Like?' Authors Kayli Simpson and Yasmin West tackle exactly this tension for companies scaling past $50M.\n\nOne of the sharpest insights in the chapter is that most growth-stage companies do not have a marketing problem. They have a clarity problem. When leadership cannot articulate what the brand stands for in a single sentence, no campaign budget in the world will fix the gap downstream.\n\nThe chapter gives leaders a practical way to pressure-test their brand from the outside in, the same way a customer would experience it.\n\nRock Your Business, available soon. Follow us for updates."
         },
-        "blog_hook": "Your brand is not what you say it is. It is what customers feel when you are not in the room to explain it. For companies scaling past $50 million, that gap between intended brand and lived brand experience becomes one of the most expensive problems leadership never sees coming. Here is how to close it before growth forces your hand.",
-        "email_subject": "What does your brand smell like?"
+        "blog_hook": "Most growing companies treat brand like a coat of paint. Something you apply after the real work is done. But companies scaling from $50M to $500M that get brand right early build a compounding asset. Those that ignore it spend years buying back attention they could have earned. Here is what the difference actually looks like in practice.",
+        "email_subject": "Does your brand pass the smell test?"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 6,
@@ -269,13 +269,6 @@
       "authors": "Caleb Hawkins, Darla Klein & Yasmin West",
       "articles": [
         {
-          "title": "Precision Over Scale: The New Rules of Hiring in 2026 - SHRM",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFVYR0VscXJpMmVqV2dwazJDTkstVDJTNG9uTlZlWHJPVkFqQ0MzZTRQSUYwUDZweWw2dE52THZKSnhBTzQtb1g5UUYzbmJTbjFJcXlVYno2ZzU4aE0yNVRwN2RIN05xTWJVWnZQejVyY2xRNmJ2SF83QmVHel9GYmdWTEdEMWZLMVk5OThMNTF0TmdKR1F4bG84cnZRZ0FU?oc=5",
-          "source": "SHRM",
-          "snippet": "Precision Over Scale: The New Rules of Hiring in 2026&nbsp;&nbsp;SHRM",
-          "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT"
-        },
-        {
           "title": "Sila Appoints Lindsay Putzer as Vice President of People to Scale Operations and Recruitment - Business Wire",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM005Qkp2UmFseU9SbEthZWN4akFzaUJwM2ZDOV96RkRzc3Q5Mnk2VE5kY04tU1NvUExUMWtoQlgwSW5tUDFjdVVVNHFCNnVYb3RmSjgxVExmQjItc2RXdEFqR1hmN3BJRHoydmg0UlhQWjFzTHNZNUZ4dGt1WkxzUThPUGdfVW9kWEpEUnVybExqNzJoeU8xTmpvXzc1T01LMjFkMkpvM2k2S1VULWhxUWQtTDFmS1FDNVZNb3RwajZMNjUzbUtWSWtBVTZueWo2a0s4UHdkaV9PaXFEMHhUY0pTRQ?oc=5",
           "source": "Business Wire",
@@ -283,36 +276,25 @@
           "pub_date": "Tue, 01 Dec 2026 14:07:53 GMT"
         },
         {
-          "title": "WorkWave Names Melinda Vedder as Chief Human Resources Officer - PCT magazine.",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1F5THVoSVJYOUJrRW9iYnYyUHNaYnlwdW9XY09NbHkzMVFtNjNYMmVYcnBieGYtamt6Yzk0SkRmSDZGakx1Ymt0T0Nya1hlWGY3OHhtUWFDRF9TU1FRd0lIX05kajU2QlBqbURiNXhQRjhJblktN2tjYmtmM29XZ3gycUtWZFZRZF9Ib2k2ZXR2cHkzaFg4dENXUzZURDA?oc=5",
-          "source": "PCT magazine.",
-          "snippet": "WorkWave Names Melinda Vedder as Chief Human Resources Officer&nbsp;&nbsp;PCT magazine.",
-          "pub_date": "Tue, 21 Apr 2026 07:00:00 GMT"
+          "title": "Webinar: AI Scaling Challenge in HR: Strategy, Readiness and Regional Realities - People Matters - HR News",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRVhWaVliYmFqZVRCeW95bDRqQU5GOVE5WjY0UkdNdl9DQlgwdDlBTHAzYnNMczU5UWVEeFFfekpKWV8tRWgwb08zRGxGek95ZmpIN005LVJEME8wTjQ0enFHeFFvLXFRNmVIM2k2Uzh1SDd3dTFMREVlaHFWbUMtZW5ReWZEbFE0NEg0VWVoUmtvNndWT25YbmhzRFNxWGNBdlhwOUEtaHpvUXd3TmVnX01DQmNPX19iaFloTnJ1QlR3TkdxTDMtMWJR0gHPAUFVX3lxTE1haEZuaVNsSDlfbVlTS29TQjk3TFNOTlQzUUxzMUhtRWItZDN6YmdaSERvOUlhaG9pM3E5ZE1LSjNTa21hZFE5RDg4WmctUkIxb2tLNGhTc1FrcWotVlN0Zk0zTUZMdmhKYURPWXc2SHl3YUZJY3V2ZVlsUjMyWGRhbWxncUd6ZEZxSTNjOWJXaVY1RnNVa3ZoSXhFY3JTTEZVa2Njc0N1a3ByWTFjcXItOFhINzYyanZuT1JfbE83dC1KYVdCWkI1bmdjTXdfNA?oc=5",
+          "source": "People Matters - HR News",
+          "snippet": "Webinar: AI Scaling Challenge in HR: Strategy, Readiness and Regional Realities&nbsp;&nbsp;People Matters - HR News",
+          "pub_date": "Fri, 27 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Dana Duman Joins Fortive as Vice President, Global Talent Acquisition - CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMHlCV1Y4Xy0xZlVjR0NZdlB5VXpBNDhZOW0zeGduMTRTZzhSZXgyMHlVZ1Fpc1dETkhmUXlvWlBZcFplSmdZZlRIWWFSa2JBVHgwR0xqRDlHRFBIdWhhQi0zZWF5NHNLeTF6eW14azc2aW5sbGtBbXlORW1QQngzLUxSR2tHcVEyVi1qMlZDckRJd3huTFp0TGlwaTZvMVczZW5n?oc=5",
+          "source": "CXO Digitalpulse",
+          "snippet": "Dana Duman Joins Fortive as Vice President, Global Talent Acquisition&nbsp;&nbsp;CXO Digitalpulse",
+          "pub_date": "Thu, 10 Sep 2026 07:00:00 GMT"
         }
       ],
       "posts": {
-        "post1": {
-          "type": "thought_leadership",
-          "text": "Hiring more people is not a growth strategy. It is a cost problem disguised as ambition.\n\nSHRM's latest research on hiring trends confirms what we see inside scaling companies every day: the businesses winning the talent game in 2026 are not casting the widest nets. They are getting precise. They know exactly what role they need, why they need it now, and what a great hire actually looks like before the first resume hits the inbox.\n\nHere is what that means in practice for leaders running $50M to $500M businesses:\n\nFirst, headcount growth should trail revenue logic, not lead it. If you cannot explain the ROI of a role in one sentence, you are not ready to hire for it.\n\nSecond, your talent bar should rise as you scale, not lower to fill seats faster. Urgency is the enemy of quality in recruiting.\n\nThird, the companies promoting people-focused leaders into the C-suite right now are signaling something: talent is a capital allocation decision, not an HR function.\n\nWhere in your organization are you hiring on urgency instead of precision?",
-          "hashtags": [
-            "#TalentStrategy",
-            "#ScalingBusiness",
-            "#LeadershipDevelopment"
-          ]
-        },
-        "post2": {
-          "type": "article_reaction",
-          "text": "A recent piece in Business Wire covered Sila appointing Lindsay Putzer as their new VP of People specifically to scale operations and recruitment. That title combination is worth pausing on.\n\nAt Autobahn, we work with companies navigating growth between $50M and $500M. One pattern we see consistently: the businesses that treat people operations and recruiting as a unified function scale faster and with less chaos than those who keep them separate.\n\nWhen your talent infrastructure is built to scale before you need it, you stop hiring reactively. You start building a bench.\n\nIf your people function is still structured for the company you were two years ago, that is worth a hard look.\n\nRead the full announcement here and think about what your own people org chart is signaling about where you are headed: https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM005Qkp2UmFseU9SbEthZWN4akFzaUJwM2ZDOV96RkRzc3Q5Mnk2VE5kQ04tU1NvUExUMWtoQlgwSW5tUDFjdVVVNHFCNnVYb3RmSjgxVExmQjItc2RXdEFqR1hmN3BJRHoydmg0UlhQWjFzTHNZNUZ4dGt1WkxzUThPUGdfVW9kWEpEUnVybExqNzJoeU8xTmpvXzc1T01LMjFkMkpvM2k2S1VULWhxUWQtTDFmS1FDNVZNb3RwajZMNjUzbUtWSWtBVTZueWo2a0s4UHdkaV9PaXFEMHhUY0pTRQ",
-          "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM005Qkp2UmFseU9SbEthZWN4akFzaUJwM2ZDOV96RkRzc3Q5Mnk2VE5kQ04tU1NvUExUMWtoQlgwSW5tUDFjdVVVNHFCNnVYb3RmSjgxVExmQjItc2RXdEFqR1hmN3BJRHoydmg0UlhQWjFzTHNZNUZ4dGt1WkxzUThPUGdfVW9kWEpEUnVybExqNzJoeU8xTmpvXzc1T01LMjFkMkpvM2k2S1VULWhxUWQtTDFmS1FDNVZNb3RwajZMNjUzbUtWSWtBVTZueWo2a0s4UHdkaV9PaXFEMHhUY0pTRQ"
-        },
-        "post3": {
-          "type": "book_tie_in",
-          "text": "WorkWave just named Melinda Vedder as their Chief Human Resources Officer. Another scaling company making a senior people investment at the top. This is not a coincidence or a trend. It is a strategic imperative.\n\nChapter 6 of our upcoming book, Rock Your Business, is called The Talent Engine. Authors Caleb Hawkins, Darla Klein, and Yasmin West built this chapter around a core idea that challenges how most growth-stage companies think about people: talent is not a support function, it is the actual engine of scale.\n\nOne thing they make clear early on is that most companies between $50M and $500M are running their talent strategy on infrastructure designed for a much smaller organization. The gap between where your people systems are and where your revenue is headed will cost you.\n\nRock Your Business -- available soon. Follow us for updates."
-        },
-        "blog_hook": "The companies scaling fastest right now are not hiring more. They are hiring better, promoting people leaders into strategic seats, and building talent infrastructure before the growth curve demands it. If your people strategy still looks like it did when you were half your current size, you are already behind. Here is what the new rules of talent look like for businesses between $50M and $500M.",
-        "email_subject": "Your talent org is built for yesterday"
+        "_parse_error": true,
+        "_raw": "{\n  \"post1\": {\n    \"type\": \"thought_leadership\",\n    \"text\": \"Hiring a VP of People is not a talent strategy. It is a starting point.\\n\\nWhen Sila recently brought on a senior people leader specifically to scale operations and recruitment, it signaled something most mid-market companies get backwards: structure has to come before speed. You cannot hire your way out of a talent problem that is actually an organizational design problem.\\n\\nHere is what leaders scaling past $50M need to understand:\\n\\n1. Talent infrastructure is a growth lever, not an HR function. If your people systems are not built to scale, adding headcount accelerates dysfunction.\\n\\n2. Recruitment and retention require different muscles. Most companies over-invest in one and neglect the other until attrition becomes a crisis.\\n\\n3. The best talent hire you can make is the one that makes every future hire easier. That means building the process, not just filling the seat.\\n\\nGrowth exposes every weakness in how you attract, develop, and keep people. The question is whether you are building ahead of that exposure or reacting to it.\\n\\nWhat is the one talent system in your company that would break first if you doubled revenue tomorrow?\",\n    \"hashtags\": [\"#TalentStrategy\", \"#ScalingLeadership\", \"#MidMarketGrowth\"]\n  },\n  \"post2\": {\n    \"type\": \"article_reaction\",\n    \"text\": \"A recent piece in People Matters HR News highlighted an upcoming webinar on the challenges companies face when scaling AI within HR, covering strategy, readiness, and how those challenges differ by region.\\n\\nFor companies scaling from $50M toward $500M, this matters more than most leaders realize. AI in HR is not a technology decision. It is a talent strategy decision. The companies that treat it as an IT procurement issue will end up with expensive tools and no behavior change.\\n\\nAt Autobahn, we see this consistently: the readiness gap is not about software. It is about whether your people leaders have the clarity and authority to drive adoption across a growing organization.\\n\\nIf your HR function is still operating the way it did when you were a $20M company, adding AI will not fix that. It will amplify it.\\n\\nRead more and register here: https://news.google.com/rss/articles/CBMiygFBVV95cUxQRVhWaVliYmFqZVRCeW95bDRqQU5GUVE5WjY0UkdNdl9DQlgwdDlBTHAzYnNMczU5UWVEeFFfekpKWV8tRWgwb08zRGxGek95ZmpIN005LVJEME8wTjQ0enFHeFFvLXFRNmVIM2k2Uzh1SDd3dTFMREVlaHFWbUMtZW5ReWZEbFE0NEg0VWVoUmtvNndWT25YbmhzRFNxWGNBdlhwOUEtaHpvUXd3TmVnX01DQmNPX19iaFloTnJ1QlR3TkdxTDMtMWJR0gHPAUFVX3lxTE1haEZuaVNsSDlfbVlTS29TQjk3TFNOTlQzUUxzMUhtRWItZDN6YmdaSERvOUlhaG9pM3E5ZE1LSjNTa21hZFE5RDg4WmctUkIxb2tLNGhTc1FrcWotVlN0Zk0zTUZMdmhKYURPWXc2SHl3YUZJY3V2ZVlsUjMyWGRhbWxncUd6ZEZxSTNjOWJXaVY1RnNVa3ZoSXhFY3JTTEZVa2Njc0N1a3ByWTFjcXItOFhINzYyanZuT1JfbE83dC1KYVdCWkI1bmdjTXdfNA\",\n    \"source_url\": \"https://news.google.com/rss/articles/CBMiygFBVV95cUxQRVhWaVliYmFqZVRCeW95bDRqQU5GUVE5WjY0UkdNdl9DQlgwdDlBTHAzYnNMczU5UWVEeFFfekpKWV8tRWgwb08zRGxGek95ZmpIN005LVJEME8wTjQ0enFHeFFvLXFRNmVIM2k2Uzh1SDd3dTFMREVlaHFWbUMtZW5ReWZEbFE0NEg0VWVoUmtvNndWT25YbmhzRFNxWGNBdlhwOUEtaHpvUXd3TmVnX01DQmNPX19iaFloTnJ1QlR3TkdxTDMtMWJR0gHPAUFVX3lxTE1haEZuaVNsSDlfbVlTS29TQjk3TFNOTlQzUUxzMUhtRWItZDN6YmdaSERvOUlhaG9pM3E5ZE1LSjNTa21hZFE5RDg4WmctUkIxb2tLNGhTc1FrcWotVlN0Zk0zTUZMdmhKYURPWXc2SHl3YUZJY3V2ZVlsUjMyWGRhbWxncUd6ZEZxSTNjOWJXaVY1RnNVa3ZoSXhFY3JTTEZVa2Nj"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 7,
@@ -320,13 +302,6 @@
       "sub": "Metrics & Performance",
       "authors": "H\u00e9ctor Arias, Matt Radicelli & Jim Randall",
       "articles": [
-        {
-          "title": "How businesses use KPIs to measure AI\u2019s performance - TechTarget",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWUzREdhV2xaWWxBYnRHQ28zVncyQV9tck9mcVVNT09qeXZYaWczTk5sNmVzbkViMnZoc18yWGVCbExlbHFfOEs4amR3S3dZcGpxZUhUS2VkYlV6T1B4SHNMUncyUjJuT2Uyc3VkY1B2VEhWMGNnSVY5cGJoNXVLRG1Gbkt3b0t2ZGkwWnBoa00zUFZN?oc=5",
-          "source": "TechTarget",
-          "snippet": "How businesses use KPIs to measure AI\u2019s performance&nbsp;&nbsp;TechTarget",
-          "pub_date": "Fri, 24 Apr 2026 07:00:00 GMT"
-        },
         {
           "title": "33 Real Estate Metrics to Track in 2026 - Oracle NetSuite",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjh6TUJWZy14dnBWaFphckdRRThpd0NUeGhDcUlxMGFzTF9UYjdkbmZZRFNNdFZUal92d0ZQekY0VFpJYU0yR1RqLTNpdXFuQllrVmR0Vi0xQ2xONXgtNVFOM3RLQXNkZEhzY1NXV0ZOSDRNbzFCbF84ZFY1OG1UOFE0SXpGWDc4a2tpWGJfR0YtV2tYVTNXZg?oc=5",
@@ -340,31 +315,38 @@
           "source": "Hootsuite Blog",
           "snippet": "Social media KPIs: 31 metrics to track in 2026&nbsp;&nbsp;Hootsuite Blog",
           "pub_date": "Tue, 20 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "How businesses use KPIs to measure AI\u2019s performance - TechTarget",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWUzREdhV2xaWWxBYnRHQ28zVncyQV9tck9mcVVNT09qeXZYaWczTk5sNmVzbkViMnZoc18yWGVCbExlbHFfOEs4amR3S3dZcGpxZUhUS2VkYlV6T1B4SHNMUncyUjJuT2Uyc3VkY1B2VEhWMGNnSVY5cGJoNXVLRG1Gbkt3b0t2ZGkwWnBoa00zUFZN?oc=5",
+          "source": "TechTarget",
+          "snippet": "How businesses use KPIs to measure AI\u2019s performance&nbsp;&nbsp;TechTarget",
+          "pub_date": "Fri, 24 Apr 2026 07:00:00 GMT"
         }
       ],
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "More KPIs do not make your business more measurable. They make it more confused.\n\nMost companies scaling past $50M fall into the same trap: they add metrics every quarter and call it accountability. What they actually build is noise. When everything is tracked, nothing is prioritized.\n\nTechTarget recently explored how businesses are now piling KPIs onto AI systems to prove performance. Sound familiar? The instinct to measure everything new and shiny is not a strategy. It is avoidance.\n\nHere is what high-growth companies do differently:\n\n1. They limit leadership dashboards to five or fewer metrics that directly connect to revenue or margin.\n2. They review KPIs for removal on the same cadence they add them.\n3. They assign a single owner to each metric, not a committee.\n\nTracking more tells you less. The discipline is not in measurement. It is in deciding what stops being measured.\n\nWhat is one metric your team tracks today that nobody actually acts on?",
+          "text": "More KPIs do not make better leaders. They make busier ones.\n\nMost companies scaling past $50M don't suffer from a lack of data. They suffer from tracking too much of it. When every department owns a dashboard and every dashboard owns thirty metrics, nothing actually gets owned.\n\nTechTarget recently explored how businesses are using KPIs to evaluate AI performance, and the pattern is familiar: organizations pile on measurement because it feels productive. It rarely is.\n\nHere is what high-performing leadership teams actually do differently:\n\nFirst, they limit accountability to a handful of metrics per person, not per department. Second, they distinguish between leading indicators that drive behavior and lagging indicators that simply report history. Third, they kill metrics on a schedule, the same way they kill underperforming initiatives.\n\nA 500-person company tracking 200 KPIs is not disciplined. It is distracted.\n\nIf you stripped your reporting down to the five numbers that actually predict your next quarter, would you know which five those are?",
           "hashtags": [
-            "#ScalingBusiness",
+            "#ScalingBusinesses",
             "#KPIs",
-            "#OperationalExcellence"
+            "#LeadershipStrategy"
           ]
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece in Hootsuite Blog listed 31 social media KPIs businesses should track in 2026.\n\nThirty-one.\n\nFor a $50M+ company trying to scale, that number is not a measurement system. It is a distraction machine.\n\nThe challenge is not access to metrics. Data is everywhere. The challenge is deciding which three or four numbers your leadership team will actually review, debate, and act on every week.\n\nCompanies that scale well do not track more. They track better. They tie each metric to a specific decision someone has the authority to make. Everything else is a vanity dashboard.\n\nBefore your team adds another KPI to the board, ask: who owns it, what decision does it drive, and what happens when the number moves?\n\nRead the full Hootsuite piece here and use it as a filter, not a checklist: https://news.google.com/rss/articles/CBMiWEFVX3lxTE92dGhtdnRxbFlLRWJYQTVZWVNwcmdlUkVINjYtN1VqRkpqa2FUVXJYYjlubHdUcEtlSEplcnZXOWlMbWRqTE1tU0NGaWZMX1ZQYlRxeUQtb3k",
-          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92dGhtdnRxbFlLRWJYQTVZWVNwcmdlUkVINjYtN1VqRkpqa2FUVXJYYjlubHdUcEtlSEplcnZXOWlMbWRqTE1tU0NGaWZMX1ZQYlRxeUQtb3k"
+          "text": "A recent piece in TechTarget examined how companies are applying KPIs to measure AI performance, and it surfaces a tension we see constantly with scaling businesses: the instinct to measure everything new and important, all at once.\n\nAt Autobahn, we work with companies between $50M and $500M, and the KPI problem is almost always the same. Leadership adds metrics as the business grows but almost never subtracts them. The result is a reporting structure that consumes management bandwidth without improving decisions.\n\nAI is not the exception to this problem. It is the latest version of it.\n\nIf your team is heading into 2025 building out new measurement frameworks, start by asking what you are willing to stop tracking first. That question will tell you more about your business maturity than any new dashboard will.\n\nRead the full piece here: https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWUzREdhV2xaWWxBYnRHQ28zVncyQV9tck9mcVVNT09qeXZYaWczTk5sNmVzbkViMnZoc18yWGVCbExlbHFfOEs4amR3S3dZcGpxZUhUS2VkYlV6T1B4SHNMUncyUjJuT2Uyc3VkY1B2VEhWMGNnSVY5cGJoNXVLRG1Gbkt3b0t2ZGkwWnBoa00zUFZN?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWUzREdhV2xaWWxBYnRHQ28zVncyQV9tck9mcVVNT09qeXZYaWczTk5sNmVzbkViMnZoc18yWGVCbExlbHFfOEs4amR3S3dZcGpxZUhUS2VkYlV6T1B4SHNMUncyUjJuT2Uyc3VkY1B2VEhWMGNnSVY5cGJoNXVLRG1Gbkt3b0t2ZGkwWnBoa00zUFZN?oc=5"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "Every fast-growing company eventually hits the same wall: too many metrics, too little clarity, and a leadership team drowning in dashboards instead of driving decisions.\n\nChapter 7 of Rock Your Business is called Death by KPIs for a reason.\n\nAuthored by H\u00e9ctor Arias, Matt Radicelli, and Jim Randall, this chapter tackles the measurement trap that quietly stalls companies on their way from $50M to $500M. One of the core ideas they unpack is that the problem is rarely a lack of data. It is the absence of a system that connects your numbers to the people accountable for moving them.\n\nIf your team can recite your KPIs but cannot tell you who owns each one or what action follows a bad week, you are not measuring performance. You are documenting it.\n\nThere is a framework for fixing that. It starts in Chapter 7.\n\nRock Your Business -- available soon. Follow us for updates."
+          "text": "There is a chapter in our upcoming book that stops a lot of executives cold the first time they read it.\n\nChapter 7 of Rock Your Business is titled Death by KPIs. It was written by H\u00e9ctor Arias, Matt Radicelli, and Jim Randall, and it tackles something most scaling companies will not say out loud: your measurement system may be the thing slowing you down.\n\nAs conversations around AI performance tracking and social media metrics flood leadership inboxes right now, the temptation is to add more rigor, more dashboards, more accountability layers. Chapter 7 offers a different lens entirely.\n\nOne insight worth sitting with: the number of KPIs a company tracks often grows in inverse proportion to how clearly its leaders understand the business.\n\nThere is a framework inside this chapter that changes how leadership teams decide what to measure and what to let go of. We will leave it at that for now.\n\nRock Your Business, available soon. Follow us for updates."
         },
-        "blog_hook": "Most companies scaling past $50M do not have a data problem. They have a discipline problem. Metrics multiply every quarter, dashboards grow longer, and somewhere along the way accountability gets diluted across a list nobody fully owns. The companies that break through to $500M and beyond are not tracking more. They are tracking smarter, with fewer numbers, clearer owners, and a direct line from each metric to a decision.",
+        "blog_hook": "Most scaling companies think their KPI problem is a data problem. It is not. It is a subtraction problem. By the time a business hits $50M, it has accumulated measurement habits from every stage of growth that came before, and almost none of them have been retired. The result is a leadership team that is technically accountable for everything and genuinely focused on nothing.",
         "email_subject": "Are your KPIs killing your momentum?"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 8,
@@ -373,6 +355,13 @@
       "authors": "Hudson Shank & Jonathan Slain",
       "articles": [
         {
+          "title": "Companies Got Workers to Use AI. Now They\u2019re Wondering Where the Return Is. - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw?oc=5",
+          "source": "WSJ",
+          "snippet": "Companies Got Workers to Use AI. Now They\u2019re Wondering Where the Return Is.&nbsp;&nbsp;WSJ",
+          "pub_date": "Mon, 14 Dec 2026 02:00:00 GMT"
+        },
+        {
           "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains - Axios",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EeDYxMDZxUi1pODY5MWl1cFo3cFlXd21OdDBjMmNYQWFTd0V2bnl2c240dTBod0ZTT1RoYUczeHBtRGRrVGo2RUVvSFJjS0xUdXJBajVXZ3Y1aTgxaVNqRWFPM0hhX3NJcmxoVnhhZ3oyX1g1MWh6QjZKd2ZrNmc?oc=5",
           "source": "Axios",
@@ -380,43 +369,36 @@
           "pub_date": "Sat, 12 Dec 2026 13:46:36 GMT"
         },
         {
-          "title": "Honeywell CEO says AI isn\u2019t about replacing workers but 'We all have to reskill ourselves\u2019 - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVUZfTEdhdi1OVVJFWGo2UUt5d3FYNHlDX1RBMGxwbGZTa1A3TkxzX1NRUUNIT1ZuY3RYMVlNWXZGMWhnYjZ3QmhSbjdGeklDaU9QZVczdjBlbTdHemhNWXFRd1RsZ3RydjZsUUhNeVlJMExmQjl3R242TlZKVjAzMjZ6OHhsc19icmZFa3pJbWxCV2luWFAxcVZ0MEc3Nk9yY0NiT1E1dVBZcW1teFE2VVpFLXdVUjA4clJXczgxZFZ0Qk1TVGFMN1B5R1lPbkxRRHJ4bU5oRDd1emRMTWtUZDdUOWxjZw?oc=5",
-          "source": "Fortune",
-          "snippet": "Honeywell CEO says AI isn\u2019t about replacing workers but 'We all have to reskill ourselves\u2019&nbsp;&nbsp;Fortune",
-          "pub_date": "Tue, 17 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Technological Leadership in the Age of AI: Eight Keys to Transforming Businesses, Talent, and Decision-Making - Telef\u00f3nica",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTXpSUGxuQnp1QWdsZ3hXZWs4cXA1eUFrVTFMOHFuRzM4OWx6Q3BLOE5LRi02UllhOVhXVmJ1dnJBZ1k5cFZvSGZ4OU02algwT1VhMC1yamR2SjJlNUVMbmhzRW1EMmVDUXRKUUNUSVFfQXNqbFRGeTJ0aHAtVW9Jd2JOcExyOE1FQXd1OXlFSk9TRVFiaGc5WXR5QUczN19QN0RXQi1xVG55NzRxY1RnS1A4bWVWMjh1SDFtcEZDTk81YTVRdTRZN09vQTZKRkFGcGNTZA?oc=5",
-          "source": "Telef\u00f3nica",
-          "snippet": "Technological Leadership in the Age of AI: Eight Keys to Transforming Businesses, Talent, and Decision-Making&nbsp;&nbsp;Telef\u00f3nica",
-          "pub_date": "Thu, 22 Oct 2026 07:00:00 GMT"
+          "title": "The AI productivity trap: Why speed doesn't equal ROI - World Economic Forum",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMC0tMXNfNHhNc2RVNnhtVTZIZGxGTk8yamtFQmxPSWM3c1JRcEVWcWZ6VW9LZkx6MDhLeEZmZHBKSHZra0gxNWZGZjljcFpTRFI0V25TVi16c0xXZ0FZblFabFhHaXVTclBHZ3N3MFp0V24wUHctN1VjSWNRVkJSYXd0aGxyTG1uVFJhcmhwbGNFOUYtQjJOYlRhR2ZMa3ZFTVhwZGFrUmRGbnZ0MFZNQTEwQWNiNThra3Y2LWFLZWpKY3pYdUMyalB2QnRoSHFZMGwtYlJBVndtdw?oc=5",
+          "source": "World Economic Forum",
+          "snippet": "The AI productivity trap: Why speed doesn't equal ROI&nbsp;&nbsp;World Economic Forum",
+          "pub_date": "Thu, 15 Oct 2026 07:00:00 GMT"
         }
       ],
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "The companies losing ground on AI are not the ones moving too slow. They are the ones treating AI like a software rollout instead of an organizational shift.\n\nVice President Vance recently cautioned business leaders that ignoring the human side of AI adoption risks a serious backlash. That warning deserves attention at the leadership level, not just HR.\n\nHere is what scaling companies should take from that:\n\n1. AI creates productivity gains that need to be redistributed visibly. If employees see efficiency improvements and feel none of the upside, trust collapses fast.\n\n2. Reskilling is not an HR initiative. It is a CEO-level priority. The Honeywell CEO said it plainly: everyone in the organization needs to evolve, starting at the top.\n\n3. The question is not whether to adopt AI. It is whether your leadership team can carry people through the change without fracturing culture.\n\nFor companies between $50M and $500M, the operational leverage from AI is real. But so is the risk of moving faster than your people can follow.\n\nWhat is your organization doing to make sure the gains from AI are felt at every level?",
+          "text": "Most companies are failing at AI not because they lack the tools, but because they never defined what success looks like.\n\nThe World Economic Forum recently highlighted something that should stop every executive in their tracks: moving faster with AI does not automatically generate returns. Speed is not a strategy. It is just speed.\n\nHere is what leaders scaling past $50M need to understand:\n\n1. Adoption is not a metric. If your team is using AI but you cannot connect it to revenue, margin, or time recaptured, you are running an experiment with no hypothesis.\n\n2. AI amplifies your existing processes. If the process is broken, AI makes the chaos faster and more expensive.\n\n3. The companies winning with AI right now are treating it like a capital investment, not a software rollout. They are asking: what does this need to return, and by when?\n\nDeployment without accountability is just another line item.\n\nWhat is the one AI initiative your company has funded this year that has a clear, measurable ROI tied to it?",
           "hashtags": [
             "#AIStrategy",
-            "#ScalingBusiness",
-            "#LeadershipDevelopment"
+            "#BusinessGrowth",
+            "#ScalingUp"
           ]
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece in Fortune features the Honeywell CEO making a point that most business leaders are still dancing around: AI is not a workforce replacement strategy, it is a reskilling imperative, and it starts with the people at the top of the org chart.\n\nAt Autobahn, we work with companies scaling from $50M to $500M, and the pattern is consistent. Leaders who frame AI as a cost-cutting tool stall out. Leaders who frame it as a capability multiplier pull ahead.\n\nIf you are running a growing company and your AI conversation is still happening only in IT, you are already behind.\n\nRead the full article and think about where your leadership team fits in this picture.\n\nhttps://news.google.com/rss/articles/CBMi5gFBVV95cUxQVUZfTEdhdi1OVVJFWGo2UUt5d3FYNHlDX1RBMGxwbGZTa1A3TkxzX1NRUUNIT1ZuY3RYMVlNWXZGMWhnYjZ3QmhSbjdGeklDaU9QZVczdjBlbTdHemhNWXFRd1RsZ3RydjZsUUhNeVlJMExmQjl3R242TlZKVjAzMjZ6OHhsc19icmZFa3pJbWxCV2luWFAxcVZ0MEc3Nk9yY0NiT1E1dVBZcW1teFE2VVpFLXdVUjA4clJXczgxZFZ0Qk1TVGFMN1B5R1lPbkxRRHJ4bU5oRDd1emRMTWtUZDdUOWxjZw?oc=5",
-          "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVUZfTEdhdi1OVVJFWGo2UUt5d3FYNHlDX1RBMGxwbGZTa1A3TkxzX1NRUUNIT1ZuY3RYMVlNWXZGMWhnYjZ3QmhSbjdGeklDaU9QZVczdjBlbTdHemhNWXFRd1RsZ3RydjZsUUhNeVlJMExmQjl3R242TlZKVjAzMjZ6OHhsc19icmZFa3pJbWxCV2luWFAxcVZ0MEc3Nk9yY0NiT1E1dVBZcW1teFE2VVpFLXdVUjA4clJXczgxZFZ0Qk1TVGFMN1B5R1lPbkxRRHJ4bU5oRDd1emRMTWtUZDdUOWxjZw?oc=5"
+          "text": "A recent piece in the Wall Street Journal raised a question that is becoming impossible to ignore: companies pushed their teams to adopt AI, and now leadership cannot find the return on that investment.\n\nThis is not an AI problem. This is a scaling problem.\n\nWhen you are growing from $50M toward $500M, every initiative needs an owner, a baseline, and a target. AI is no different. Without that structure, you end up with a workforce that is busy and tools that are active, but results that are invisible.\n\nAt Autobahn, we work with leadership teams to treat AI adoption the way they treat any other growth lever: with accountability built in from day one, not bolted on after the fact.\n\nIf your team is using AI but you cannot measure what changed, it is time to revisit the rollout. Read the full article and then ask your leadership team if the same story is playing out in your company.\n\nhttps://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "Every leader right now is asking some version of the same question: how do we actually use AI to run a better business without losing what makes our culture work?\n\nChapter 8 of Rock Your Business tackles exactly this. Titled The Third Monitor Theory, the chapter is authored by Hudson Shank and Jonathan Slain, and it offers a framework for how scaling companies can embed AI into daily decision-making in a way that sharpens focus instead of creating noise.\n\nThe core idea is simpler than most AI frameworks you have seen, and that is precisely why it works for companies operating between $50M and $500M. It is built for leaders who need results, not theory.\n\nWe will share more as the release gets closer.\n\nRock Your Business, available soon. Follow us for updates."
+          "text": "The question is not whether your company should be using AI. The question is whether your leadership team has built the structure to actually capture its value.\n\nChapter 8 of our upcoming book, Rock Your Business: Navigating the Road from $50 Million to $500 Million and Beyond, tackles this head-on. Titled The Third Monitor Theory, the chapter is authored by Hudson Shank and Jonathan Slain and addresses something most AI conversations completely miss: the gap between activity and outcomes at the leadership level.\n\nThe insight that keeps coming up in our client work is that AI does not create leverage on its own. It creates leverage when it is connected to the right role, the right decision, and the right goal. That connection is not automatic, and it is not accidental.\n\nThe companies that figure this out early will have a significant structural advantage over those still chasing adoption metrics.\n\nRock Your Business, available soon. Follow us for updates."
         },
-        "blog_hook": "Most companies are treating AI like a technology decision. The ones scaling fastest are treating it like a leadership decision. The difference shows up in culture, retention, and execution speed. Here is what business leaders between $50M and $500M need to understand about AI adoption before they get left behind by the companies willing to rethink how their people work.",
-        "email_subject": "AI won't scale your company. This will."
+        "blog_hook": "Your team is using AI every day. Your dashboards are full of activity. And yet your CFO is asking the same uncomfortable question leadership teams across the country are facing right now: where is the return? The problem is not the technology. The problem is that most companies deployed AI without ever deciding what it needed to accomplish. Here is how scaling companies are fixing that.",
+        "email_subject": "Your AI is running. Your ROI isn't."
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 9,
@@ -449,26 +431,26 @@
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "The leaders most likely to derail your company's growth from $50M to $500M are not the ones who lack confidence. They are the ones who have learned to perform confidence while privately doubting every major decision they make.\n\nImposter syndrome does not go away when you hit a revenue milestone. Research covered in CEOWORLD magazine confirms it actually intensifies as the stakes get higher and the spotlight gets brighter.\n\nHere is what scaling leaders need to understand:\n\nFirst, imposter syndrome in a high-growth environment is not a personal flaw. It is a signal that you are operating at the edge of your current experience. That edge is exactly where growth happens.\n\nSecond, the leaders who perform best at scale are not the ones who eliminated self-doubt. They are the ones who stopped letting it make decisions for them.\n\nThird, your team reads your psychology. When you model quiet confidence in the face of uncertainty, you build an organization that can hold its nerve through hard pivots.\n\nSo here is the real question: Is your self-doubt a liability, or is it the most underutilized performance signal in your business?",
+          "text": "The most dangerous leaders in a scaling company are not the ones who doubt themselves. They are the ones who stopped doubting themselves too soon.\n\nImposter syndrome gets treated like a problem to fix. But at the $50M to $500M stage, a healthy dose of self-questioning is actually a competitive advantage. Leaders who feel the pressure to prove themselves tend to listen harder, build stronger teams, and stress-test their assumptions more rigorously than those who have fully bought their own press.\n\nRecent reporting in Forbes found that highly accomplished leaders, even those who dominate their industries, still wrestle with imposter syndrome regularly. That is not a flaw in their wiring. That is a signal worth paying attention to.\n\nThree things scaling leaders should know: First, imposter syndrome and incompetence are not the same thing. Second, the feeling often peaks right before a major growth inflection. Third, the leaders who thrive are the ones who act in spite of the doubt, not after it disappears.\n\nSo here is the real question: Is your self-doubt slowing you down, or is it actually keeping you sharp?",
           "hashtags": [
             "#Leadership",
-            "#BusinessGrowth",
+            "#ScalingUp",
             "#ExecutiveMindset"
           ]
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece in SmartBrief makes an important distinction: imposter syndrome does not have to be a ceiling. It can be redirected into something that actually sharpens your performance.\n\nThat reframe matters enormously for companies scaling past $50M.\n\nAt that stage, leaders are constantly operating in territory they have never navigated before. New markets, larger teams, bigger capital decisions. The internal voice that says you are not ready for this is almost guaranteed to show up. The question is what you do with it.\n\nAt Autobahn, we work with leaders who are building something genuinely hard. The ones who scale successfully are not fearless. They are the ones who have built the self-awareness to use doubt as data rather than as a stop sign.\n\nRead the SmartBrief piece and think about which direction your doubt is currently pointing you.\n\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxPcWlSQ3p1c1lWT2t6OUJ2Qk82ZkdWUDJ3d2dZYUNnT3IxaFY5RDdENHk2QW9jV2tFcE85SUp6aE13SGtMajJGY2x3YW9DSUZSd0ttdkZSSmZFOTNnT3J1QmlITndrOTVjQ0ZDR0FqUnlueHVHWnhNWHJpTlFNcDdWQ3pzQm01em93NVE",
+          "text": "A recent piece in SmartBrief makes a compelling case that imposter syndrome does not have to be a liability. With the right reframe, it can be redirected into genuine self-assurance and sharper decision-making.\n\nThat matters a lot for companies in the $50M to $500M growth range. At that stage, leadership psychology is not a soft topic. It is an operational one. When executives carry unexamined self-doubt into high-stakes rooms, it shows up as hesitation on key hires, over-delegation on strategy, and a reluctance to hold the line on hard calls.\n\nAt Autobahn, we work with leaders who are objectively capable and still feel like they are one bad quarter away from being found out. The first step is naming it. The second step is building the frameworks that let you lead through it.\n\nRead the SmartBrief piece here and think about where this might be showing up on your own leadership team: https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWlSQ3p1c1lWT2t6OUJ2Qk82ZkdWUDJ3d2dZYUNnT3IxaFY5RDdENHk2QW9jV2tFcE85SUp6aE13SGtMajJGY2x3YW9DSUZSd0ttdkZSSmZFOTNnT3J1QmlITndrOTVjQ0ZDR0FqUnlueHVHWnhNWHJpTlFNcDdWQ3pzQm01em93NVE",
           "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWlSQ3p1c1lWT2t6OUJ2Qk82ZkdWUDJ3d2dZYUNnT3IxaFY5RDdENHk2QW9jV2tFcE85SUp6aE13SGtMajJGY2x3YW9DSUZSd0ttdkZSSmZFOTNnT3J1QmlITndrOTVjQ0ZDR0FqUnlueHVHWnhNWHJpTlFNcDdWQ3pzQm01em93NVE"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "Forbes recently reported that women leaders in the travel industry face persistent imposter syndrome, even while dominating the field by nearly every measurable metric. Success, it turns out, is not a cure.\n\nChapter 9 of our upcoming book, Rock Your Business, tackles this head-on. The chapter is titled How Could You Be Successful and Not Have It, and it was written by Samantha Frost, Caleb Hawkins, and Rafa Loyo.\n\nThe title is not rhetorical. It is a provocation aimed directly at leaders who have built something real and still cannot shake the feeling that they are one bad quarter away from being found out.\n\nOne insight the chapter surfaces: the architecture of your self-doubt changes as your company scales. What worked to manage it at $10M will not hold at $100M. Leaders need a new relationship with that voice, not just better coping strategies.\n\nRock Your Business, available soon. Follow us for updates."
+          "text": "Chapter 9 of Rock Your Business is titled \"How Could You Be Successful and Not Have It?\" and it asks the question that most leadership books are afraid to put on the page.\n\nAuthored by Samantha Frost, Caleb Hawkins, and Rafa Loyo, this chapter tackles imposter syndrome not as a personal development issue but as a scaling issue. The insight that stops leaders cold is this: the very traits that got a company to $50M often become the source of the doubt that keeps leadership from pushing to $500M.\n\nFrost, Hawkins, and Loyo do not offer a quick fix. They offer a framework for understanding why success and self-doubt so often travel together, and what to do when they do.\n\nIf you lead a company in serious growth mode, this chapter will feel uncomfortably familiar in the best possible way.\n\nRock Your Business, available soon. Follow us for updates."
         },
-        "blog_hook": "Every leader scaling past $50M eventually hits the same invisible wall. Not a market problem. Not a capital problem. A psychology problem. Imposter syndrome does not care how much revenue you have generated or how many people depend on your decisions. It scales right alongside your company, and if you do not have a framework for it, it will cost you the very growth you have worked to build.",
-        "email_subject": "The doubt that scales with your revenue"
+        "blog_hook": "Every leader scaling past $50M hits a moment when success and self-doubt arrive at the same time. Most try to hide one of them. The ones who build lasting companies learn to work with both. Here is what the research shows, what experienced operators have lived, and what it actually takes to lead through the gap between who you are and who you think you need to be.",
+        "email_subject": "Success and self-doubt: why they travel together"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     },
     {
       "chapter": 10,
@@ -477,11 +459,11 @@
       "authors": "Samantha Frost, Jonathan & Katherine Slain",
       "articles": [
         {
-          "title": "Life after selling a business: wealth planning questions for entrepreneurs - Deutsche Bank Wealth Management",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQnVGcTRaaEZIeWFJZXg4cVRYZmFWZ291RHhfWm1Veml1bDN5ekUyYXlIck1jcWxoLWpSRHVYV1ZWX0UzQVEzc09tRDBsYnQwaHBhamdYQ2pwVkdfd2szYU5zQXNwVENqVjY3a183ZVJoa1ZlVVZTUHJwRzA2NUx1QmsyUGU2cVhfSkJRRGplUUhHQWxPNVYtemU2YUhZeXpzck1Rb05ZUWRnMnh1OWZTaW51Z3pHZTZYU0hBbThZUFczdnVleWs4dlVnclhobU9KejVR?oc=5",
-          "source": "Deutsche Bank Wealth Management",
-          "snippet": "Life after selling a business: wealth planning questions for entrepreneurs&nbsp;&nbsp;Deutsche Bank Wealth Management",
-          "pub_date": "Fri, 02 Oct 2026 07:00:00 GMT"
+          "title": "Slain Baltimore tech entrepreneur Pava LaPere credited as co-author of new book - The Baltimore Banner",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYS15LTd2bW1yNkU3OHFiYVZ6S3ludm9uVXQxc0o3ZzZKeGQ2TXBiVEZlNE9YUzc5dVhYMzZVRW1ZeWtnNk5XcEsta08yVFRIdXlHNGlSUVVxSF9pNi1Va0doSWNiY3hIRlRSN3I4Vl92MG9Ia0JZVFNYeWFsUTZNdHBoNmFlWmJzemE2ak00YXZXeEtFbFBDcjdn?oc=5",
+          "source": "The Baltimore Banner",
+          "snippet": "Slain Baltimore tech entrepreneur Pava LaPere credited as co-author of new book&nbsp;&nbsp;The Baltimore Banner",
+          "pub_date": "Tue, 24 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "Chicago entrepreneurs plan $250 million deep-tech fund - Crain's Chicago Business",
@@ -501,26 +483,26 @@
       "posts": {
         "post1": {
           "type": "thought_leadership",
-          "text": "The most dangerous moment in a scaling company is not a failed product launch or a down quarter. It is when the founder finally has money and no idea what they actually want.\n\nDeutsche Bank Wealth Management recently highlighted how entrepreneurs who sell or scale their businesses often face an identity crisis that no financial plan anticipated. The numbers get handled. The person does not.\n\nIf you are running a $50M or larger business, here is what that means for you right now:\n\nFirst, the company is probably consuming your entire definition of purpose. That is a liability, not a badge of honor.\n\nSecond, work-life design is a strategy decision, not a personal development exercise. It belongs in your operating plan.\n\nThird, the leaders who scale well long-term have written answers to the question: what is this business actually in service of in my life?\n\nMost executives can describe their five-year revenue plan in detail. Very few can describe their five-year life plan with the same clarity.\n\nWhat would yours say if you wrote it today?",
+          "text": "The most dangerous thing a $50M+ CEO can do is treat rest as a reward for performance.\n\nIt is not. It is a precondition for it.\n\nThe U.S. Chamber of Commerce recently highlighted a wave of business books aimed at entrepreneurs, and a common thread across all of them is this: the leaders who scale successfully are the ones who design their lives with the same intentionality they design their businesses.\n\nHere is what that actually looks like in practice:\n\nFirst, your calendar is a strategic document. If your personal life is not on it, your business will consume it.\n\nSecond, defining what 'enough' means to you before you hit $200M is not a luxury conversation. It is a governance decision. Leaders who skip it make erratic choices at scale.\n\nThird, the people around you absorb your rhythms. A burned-out CEO does not just hurt themselves. They set the operational tempo for the entire organization.\n\nSo here is the question worth sitting with: If your business doubled tomorrow, would your life get better or just bigger?",
           "hashtags": [
             "#Leadership",
-            "#BusinessGrowth",
-            "#LifePlanning"
+            "#ScalingUp",
+            "#WorkLifeDesign"
           ]
         },
         "post2": {
           "type": "article_reaction",
-          "text": "A recent piece in Deutsche Bank Wealth Management explores the wealth planning questions entrepreneurs face after selling a business. It is a practical look at finances, but the deeper issue it surfaces is one we see constantly at Autobahn: founders who scaled hard and planned for the exit, but never planned for what comes after the exit.\n\nFor companies in the $50M to $500M range, this is not a post-sale problem. It is a right-now problem. The decisions you make about your time, your role, and your personal goals directly shape how your company gets built and whether it survives a leadership transition.\n\nLife planning is not soft. It is structural. If you have not stress-tested what you actually want your business to do for your life, that is a gap worth closing before the next growth stage.\n\nRead the full piece here: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQnVGcTRaaEZIeWFJZXg4cVRYZmFWZ291RHhfWm1Veml1bDN5ekUyYXlIck1jcWxoLWpSRHVYV1ZWX0UzQVEzc09tRDBsYnQwaHBhamdYQ2pwVkdfd2szYU5zQXNwVENqVjY3a183ZVJoa1ZlVVZTUHJwRzA2NUx1QmsyUGU2cVhfSkJRRGplUUhHQWxPNVYtemU2YUhZeXpzck1Rb05ZUWRnMnh1OWZTaW51Z3pHZTZYU0hBbThZUFczdnVleWs4dlVnclhobU9KejVR?oc=5",
-          "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQnVGcTRaaEZIeWFJZXg4cVRYZmFWZ291RHhfWm1Veml1bDN5ekUyYXlIck1jcWxoLWpSRHVYV1ZWX0UzQVEzc09tRDBsYnQwaHBhamdYQ2pwVkdfd2szYU5zQXNwVENqVjY3a183ZVJoa1ZlVVZTUHJwRzA2NUx1QmsyUGU2cVhfSkJRRGplUUhHQWxPNVYtemU2YUhZeXpzck1Rb05ZUWRnMnh1OWZTaW51Z3pHZTZYU0hBbThZUFczdnVleWs4dlVnclhobU9KejVR?oc=5"
+          "text": "A recent piece in The Baltimore Banner highlighted that the late tech entrepreneur Pava LaPere is being credited as a co-author on an upcoming business book, honoring her contributions before her tragic passing.\n\nIt is a meaningful reminder for every founder and executive scaling a company: the people who shape your thinking deserve recognition, and the ideas they carry deserve to outlast the moment.\n\nAt Autobahn, we work with leaders navigating the $50M to $500M stretch every day. That stage demands so much from founders that legacy, relationships, and personal vision often get deprioritized until something forces the conversation.\n\nDo not wait for a crisis to ask what you are building toward and who deserves credit for helping you get there.\n\nRead the full story here: https://news.google.com/rss/articles/CBMimgFBVV95cUxOYS15LTd2bW1yNkU3OHFiYVZ6S3ludm9uVXQxc0o3ZzZKeGQ2TXBiVEZlNE9YUzc5dVhYMzZVRW1ZeWtnNk5XcEsta08yVFRIdXlHNGlSUVVxSF9pNi1Va0doSWNiY3hIRlRSN3I4Vl92MG9Ia0JZVFNYeWFsUTZNdHBoNmFlWmJzemE2ak00YXZXeEtFbFBDcjdn?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYS15LTd2bW1yNkU3OHFiYVZ6S3ludm9uVXQxc0o3ZzZKeGQ2TXBiVEZlNE9YUzc5dVhYMzZVRW1ZeWtnNk5XcEsta08yVFRIdXlHNGlSUVVxSF9pNi1Va0doSWNiY3hIRlRSN3I4Vl92MG9Ia0JZVFNYeWFsUTZNdHBoNmFlWmJzemE2ak00YXZXeEtFbFBDcjdn?oc=5"
         },
         "post3": {
           "type": "book_tie_in",
-          "text": "When Deutsche Bank Wealth Management raised the question of what entrepreneurs actually want after a major financial milestone, it pointed at something most business books ignore entirely: the person doing the scaling.\n\nChapter 10 of Rock Your Business, titled Coming Up for Air, goes there directly. Written by Samantha Frost alongside Jonathan and Katherine Slain, this chapter treats life planning as a business discipline, not a luxury you earn after hitting a number.\n\nOne insight the chapter surfaces: the leaders who build the most durable companies are the ones who have already answered the hard personal questions before the pressure peaks, not after. The framework they share is specific, actionable, and built for founders who are already in the arena.\n\nIf you are scaling and you have been putting off this conversation with yourself, this chapter is the reason to stop waiting.\n\nRock Your Business -- available soon. Follow us for updates."
+          "text": "The story of Pava LaPere being honored as a co-author posthumously is a sharp and sobering reminder of something Chapter 10 of Rock Your Business addresses head-on.\n\nThe chapter is called 'Coming Up for Air,' and it was written by Samantha Frost alongside Jonathan and Katherine Slain. It tackles something most scaling leaders avoid until they cannot: intentional life planning.\n\nNot time management. Not productivity hacks. Life planning. The kind where you get honest about what you actually want your life to look like at $200M, $500M, and beyond, and whether the path you are on gets you there.\n\nOne insight from the chapter that tends to stop leaders cold: most executives can describe their five-year business plan in detail but cannot articulate a single personal goal they are working toward right now.\n\nThat gap is not a scheduling problem. It is a vision problem.\n\nRock Your Business, available soon. Follow us for updates."
         },
-        "blog_hook": "Most $50M+ executives have a detailed growth strategy and no personal life plan. That gap is not a wellness issue. It is a business risk. The founders who scale sustainably have done the harder work of defining what the company is actually in service of in their lives. Here is what that looks like in practice, and why it belongs in your operating rhythm now.",
-        "email_subject": "Your growth plan is missing one thing"
+        "blog_hook": "Most executives scaling past $50M have a growth plan, an ops plan, and a talent plan. Almost none of them have a life plan. That is not a personal failure. It is a structural one. The same rigor you apply to hitting your next revenue milestone needs to be applied to designing a life you actually want to live when you get there. Here is where to start.",
+        "email_subject": "Your business plan is set. What about your life?"
       },
-      "scraped_at": "2026-12-15"
+      "scraped_at": "2026-12-16"
     }
   ]
 }
