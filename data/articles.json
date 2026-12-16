@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:25:06.313364+00:00",
+  "generated_at": "2026-12-16T20:37:38.274396+00:00",
   "chapters": [
     {
       "chapter": 1,
@@ -7,6 +7,13 @@
       "sub": "Leadership & Scaling",
       "authors": "Katherine Slain",
       "articles": [
+        {
+          "title": "UVeye appoints Nurit Shiber as Chief People Officer - CTech",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTc0oxMTNxbVdKV0pMX2o5MlRoV29hVFI0ZXkzU2VOTVdKYXhBdldxWUd2Rkc2V1piN2NLT1hIRk91RUpNamRnVlpFTEp5dlF2a3NMQVR2VkF6WTIxR0pQX2hRTk9SeUFpRlE?oc=5",
+          "source": "CTech",
+          "snippet": "UVeye appoints Nurit Shiber as Chief People Officer&nbsp;&nbsp;CTech",
+          "pub_date": "Wed, 16 Dec 2026 09:39:00 GMT"
+        },
         {
           "title": "Warren Thompson Talks Scaling Business Amid Corporate DEI Rollbacks - Black Enterprise",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzRweElCSG9JTnRJdjZlNnhnVXdBbDFWeEhHMFJkeFRxWnBYMi1VLU9USHVZcXZMQUJ4OEpxREJQMXZCcGNHN21sa09qeHFzd1haZnVETHhvYkNCdVZMa3ZRTm9LZjBrcXhoRzJ3QktqS1RKal9RYlVMVHc2dEFVYmp3b0t0eXZDRmttdFVEZUF4bkd4aGtqNG1B?oc=5",
@@ -20,13 +27,6 @@
           "source": "NioCorp Developments Ltd.",
           "snippet": "NioCorp Strengthens Executive Team in Preparation for Full-Scale Construction and Operations&nbsp;&nbsp;NioCorp Developments Ltd.",
           "pub_date": "Mon, 30 Nov 2026 21:26:47 GMT"
-        },
-        {
-          "title": "What Executives Need to Understand Before Scaling AI Across the Organization - Stanford Graduate School of Business",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVhzWHYzT1VheXhTVGVNSHgtQlFMMHFPZHFoUmxYQTJ2SllrZG91d2trSW1UTHdBdmlhNVB6Q2FZeDVUSnRkWm1qaFRaN3ZDR2JvXzdtbkkwVF9rbXBwZ3QtWFp3ME92aXVESVRrY1RVUF9HWnp0ZUNJYktpN180aGx2OURxdm4wc0Z6UU1CeFdhVTFrLTloQ05wLWgwVThrNjZkZXBIMWNHcUkzc2tv?oc=5",
-          "source": "Stanford Graduate School of Business",
-          "snippet": "What Executives Need to Understand Before Scaling AI Across the Organization&nbsp;&nbsp;Stanford Graduate School of Business",
-          "pub_date": "Tue, 04 Aug 2026 17:23:25 GMT"
         }
       ],
       "scraped_at": "2026-12-16"
@@ -45,18 +45,18 @@
           "pub_date": "Tue, 06 Oct 2026 13:48:39 GMT"
         },
         {
-          "title": "75% of Founders Regret Selling Their Business Within a Year \u2014 Here's How to Walk Away With More Than Just Money - Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3AyQ1laMWg4RFBmUUNfa1RsZXh0YUdxLXAyOEhlVlFiZzBkM1M2azVCbmtYUHpOZkh5SlpibFUxWmtsOGpEUkRHaHhhZEtEODJQUF8tN1RadUhUd1FBaVA1akZlSTRrRHB1cnZuMExrQ1YtNXVUQnl5cERTVVctY1pfRjZWcHhhNmtYOG1VRHZ0UEFfb1U5Wlh3TzBHd3c4V0RObWE4bmhlaTdGcGFQaDJ2LWRPQVJ0SUk5SHBLQlhnQTE2Rmtya2JySHlKb0RScEhLTExhN000NzdBaXo5UWNPelJuWDVmbGQ4RA?oc=5",
-          "source": "Entrepreneur",
-          "snippet": "75% of Founders Regret Selling Their Business Within a Year \u2014 Here's How to Walk Away With More Than Just Money&nbsp;&nbsp;Entrepreneur",
-          "pub_date": "Thu, 30 Jul 2026 07:00:00 GMT"
-        },
-        {
           "title": "How to Create an Exit Strategy for Your Business - US Chamber",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONERpMjFwUjkzVW8xLTRScUhVWTQ5VUFMS1R5cFY4c2p2eXYzZ3NYc0V0NUlaMmREUXM2N3VSaThYUjhERGNiSmhFTDB5TVBYNEhrOU9WSHRyYThWWUlUY2RYNlVFNkhvVGU4V3h1bXAtVzUwVVh0bG5FOWxmTUNJTTBJYjI?oc=5",
           "source": "US Chamber",
           "snippet": "How to Create an Exit Strategy for Your Business&nbsp;&nbsp;US Chamber",
           "pub_date": "Tue, 03 Feb 2026 08:00:00 GMT"
+        },
+        {
+          "title": "75% of Entrepreneurs Regret Their Exit. Here Are the 3 Things They're Missing. - entrepreneur.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY3RRaHdHa0dPQmVheUxIWl9QNFJ5R0dJUE83ZnV5WG44WUlRSnpvWVpkVllmOWZzNGJtcjBuSjZRN0ROSlpKQVp2NjdOcDIxZm84T1JCV2VCSENsYkdBMjZpTVBTSUpLWF9VYnM5ckIyX1QxVjc2NnVBd3FGVlZRLXU3OVVPbU1jUW42RWhXRVlDN0tleGdiTGprYUttWkVD?oc=5",
+          "source": "entrepreneur.com",
+          "snippet": "75% of Entrepreneurs Regret Their Exit. Here Are the 3 Things They're Missing.&nbsp;&nbsp;entrepreneur.com",
+          "pub_date": "Thu, 14 May 2026 07:00:00 GMT"
         }
       ],
       "scraped_at": "2026-12-16"
@@ -82,11 +82,11 @@
           "pub_date": "Sun, 13 Dec 2026 19:47:05 GMT"
         },
         {
-          "title": "When Strategic Planning Becomes a Ritual\u2014Execution Suffers - Associations Now",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVRDYk1hV3JSUTNXQlFEalIyVFJoR3RkQkQxbHpNM19wN1FQUFZYNVlSV1h1YVJzdGl4VUFJQlVRYXVFQ3JPMHN1c3ZqQ2NvSXNCSmJneUZXa2VrSVI1RFJGNnF5aXE4OXZGcG5VZk1hTFkzX2MycE5GNzZTYVJGZjJJVXZsNk5zOW1JRWI2RFhsT2JYTDUxZ0RlOW1BQ1U?oc=5",
-          "source": "Associations Now",
-          "snippet": "When Strategic Planning Becomes a Ritual\u2014Execution Suffers&nbsp;&nbsp;Associations Now",
-          "pub_date": "Mon, 04 May 2026 07:00:00 GMT"
+          "title": "Indra Group reorganizes itsManagement Committee to align with its new operating model - Indra Group",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXp3anE4OVZMTDNtYnlEcjRoTHhRVDUzQnIyckplanJXWk5yelNWaklIeEtZOVVmUVdoZ19raGk5dkdNRVBic2FLcFo4OE4yc3ptc2wtUGFlYVA4NVE4bl9aT0JLZnVma0hMZFl6aGlkSjVUMUlQcUlEczB3Q25LVzlMWGk3azNqbU43cWRTREdsMl9lNnZiYnRhSEZUWHh2ZFZONGVkXzczNlA5NjZ3eklwXzRWeDc1RGJwVA?oc=5",
+          "source": "Indra Group",
+          "snippet": "Indra Group reorganizes itsManagement Committee to align with its new operating model&nbsp;&nbsp;Indra Group",
+          "pub_date": "Tue, 29 Sep 2026 21:05:20 GMT"
         }
       ],
       "scraped_at": "2026-12-16"
@@ -105,18 +105,18 @@
           "pub_date": "Fri, 11 Sep 2026 07:00:00 GMT"
         },
         {
+          "title": "B2B Growth Masters\u2019 Formula for Repeatably Capturing New Customers - Bain & Company",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnFuY29VYUwzZ2FBUUstT3NwOGJncXBFSm03ajFydXhEMUxzOVZRaXE0VndTOEtzX2ZfQUtySjJFX1F3ek1aTXRreFFJLUdyOWY1bWZ3RFZiTGNTNFlIVmtHVURtOW55bzBsVFREVXJudUE4TmhqZUVOSFZLUE5YNE1weU5NV0Rla3hxMW1oZDhTd3ZvR1lUQm9xRm04cFVQNUZBQ19lZnBxMnFBZXJjQVNNV2RWMWJsMmJV?oc=5",
+          "source": "Bain & Company",
+          "snippet": "B2B Growth Masters\u2019 Formula for Repeatably Capturing New Customers&nbsp;&nbsp;Bain & Company",
+          "pub_date": "Mon, 30 Mar 2026 07:00:00 GMT"
+        },
+        {
           "title": "The surprising economics of B2B growth: The new survival threshold\u2014and what it takes to thrive - McKinsey & Company",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF9ESENPR051cXUxeXhTRWdnZlNlSnVFb09xUE9tcHVhYmZwVUJSSnhnVFVuZHl5YXp1UDZseHBVaEFwTW04TFBSYUZFczVpUUJWRzhKVDd6b05ycDd6emR0bFlhbUhDUlhKakRnVGVyYTNoRjk0Ti1wZDR0RUd6cmZldHdfWDFLU3VjWHBib1NPVlY4NmRqZEdkajg4WVZOWVljaVZVVmRPdDVXcXB3a1dYSlZrSHM1MUxXS0pjWGRtdTcweHVNXy04a01fcVNza1E5TzctSGhyMkVwSEFXenRQcnVUSUdLd3VqbGszLWZtUVNKQ2phZk13ckNIbC1f?oc=5",
           "source": "McKinsey & Company",
           "snippet": "The surprising economics of B2B growth: The new survival threshold\u2014and what it takes to thrive&nbsp;&nbsp;McKinsey & Company",
           "pub_date": "Thu, 28 May 2026 07:00:00 GMT"
-        },
-        {
-          "title": "AI Won\u2019t Transform Your Go-to-Market Until You Transform the Work - Bain & Company",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeGV5Vmk4UVFrU3FZc19qNmhLSjZVNzktWkFTYVJJV3pYd2g2VXdFakpTRWdDXzBrNUJ3T0NMakJ0QVo3Vmk1N1BrcHY4UWl3b1c5QUZrY1NlSzlrd1RJQjI5cUs3LUdVTUV4TzJDdmRyMnc4eTQ2UVpJX1diYXNNakRKZTBNTHVKT1FnTGpxaHFDZ1cxS1RPSG1RX0VKWmVyUnhVQnd0MnExTy1nUWwwRzF2NXdPQmNJaWc?oc=5",
-          "source": "Bain & Company",
-          "snippet": "AI Won\u2019t Transform Your Go-to-Market Until You Transform the Work&nbsp;&nbsp;Bain & Company",
-          "pub_date": "Mon, 30 Mar 2026 07:00:00 GMT"
         }
       ],
       "scraped_at": "2026-12-16"
@@ -158,6 +158,13 @@
       "authors": "Caleb Hawkins, Darla Klein & Yasmin West",
       "articles": [
         {
+          "title": "Precision Over Scale: The New Rules of Hiring in 2026 - SHRM",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFVYR0VscXJpMmVqV2dwazJDTkstVDJTNG9uTlZlWHJPVkFqQ0MzZTRQSUYwUDZweWw2dE52THZKSnhBTzQtb1g5UUYzbmJTbjFJcXlVYno2ZzU4aE0yNVRwN2RIN05xTWJVWnZQejVyY2xRNmJ2SF83QmVHel9GYmdWTEdEMWZLMVk5OThMNTF0TmdKR1F4bG84cnZRZ0FU?oc=5",
+          "source": "SHRM",
+          "snippet": "Precision Over Scale: The New Rules of Hiring in 2026&nbsp;&nbsp;SHRM",
+          "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT"
+        },
+        {
           "title": "Sila Appoints Lindsay Putzer as Vice President of People to Scale Operations and Recruitment - Business Wire",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM005Qkp2UmFseU9SbEthZWN4akFzaUJwM2ZDOV96RkRzc3Q5Mnk2VE5kY04tU1NvUExUMWtoQlgwSW5tUDFjdVVVNHFCNnVYb3RmSjgxVExmQjItc2RXdEFqR1hmN3BJRHoydmg0UlhQWjFzTHNZNUZ4dGt1WkxzUThPUGdfVW9kWEpEUnVybExqNzJoeU8xTmpvXzc1T01LMjFkMkpvM2k2S1VULWhxUWQtTDFmS1FDNVZNb3RwajZMNjUzbUtWSWtBVTZueWo2a0s4UHdkaV9PaXFEMHhUY0pTRQ?oc=5",
           "source": "Business Wire",
@@ -165,18 +172,11 @@
           "pub_date": "Tue, 01 Dec 2026 14:07:53 GMT"
         },
         {
-          "title": "Webinar: AI Scaling Challenge in HR: Strategy, Readiness and Regional Realities - People Matters - HR News",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRVhWaVliYmFqZVRCeW95bDRqQU5GOVE5WjY0UkdNdl9DQlgwdDlBTHAzYnNMczU5UWVEeFFfekpKWV8tRWgwb08zRGxGek95ZmpIN005LVJEME8wTjQ0enFHeFFvLXFRNmVIM2k2Uzh1SDd3dTFMREVlaHFWbUMtZW5ReWZEbFE0NEg0VWVoUmtvNndWT25YbmhzRFNxWGNBdlhwOUEtaHpvUXd3TmVnX01DQmNPX19iaFloTnJ1QlR3TkdxTDMtMWJR0gHPAUFVX3lxTE1haEZuaVNsSDlfbVlTS29TQjk3TFNOTlQzUUxzMUhtRWItZDN6YmdaSERvOUlhaG9pM3E5ZE1LSjNTa21hZFE5RDg4WmctUkIxb2tLNGhTc1FrcWotVlN0Zk0zTUZMdmhKYURPWXc2SHl3YUZJY3V2ZVlsUjMyWGRhbWxncUd6ZEZxSTNjOWJXaVY1RnNVa3ZoSXhFY3JTTEZVa2Njc0N1a3ByWTFjcXItOFhINzYyanZuT1JfbE83dC1KYVdCWkI1bmdjTXdfNA?oc=5",
-          "source": "People Matters - HR News",
-          "snippet": "Webinar: AI Scaling Challenge in HR: Strategy, Readiness and Regional Realities&nbsp;&nbsp;People Matters - HR News",
-          "pub_date": "Fri, 27 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Dana Duman Joins Fortive as Vice President, Global Talent Acquisition - CXO Digitalpulse",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMHlCV1Y4Xy0xZlVjR0NZdlB5VXpBNDhZOW0zeGduMTRTZzhSZXgyMHlVZ1Fpc1dETkhmUXlvWlBZcFplSmdZZlRIWWFSa2JBVHgwR0xqRDlHRFBIdWhhQi0zZWF5NHNLeTF6eW14azc2aW5sbGtBbXlORW1QQngzLUxSR2tHcVEyVi1qMlZDckRJd3huTFp0TGlwaTZvMVczZW5n?oc=5",
-          "source": "CXO Digitalpulse",
-          "snippet": "Dana Duman Joins Fortive as Vice President, Global Talent Acquisition&nbsp;&nbsp;CXO Digitalpulse",
-          "pub_date": "Thu, 10 Sep 2026 07:00:00 GMT"
+          "title": "Cognizant (CTSH) Selects Oracle (ORCL) Fusion Cloud Recruiting to Scale Global Talent Acquisition - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYjVkTXhZazZ5NG5PbGVJUTd0RkI5STBHb1Vuc3RJT3VSeVFiTjk3Qm9MU3Nhb3Vwa1pXSXR4SXVHWjhuMUhSTkY3RkVTOFNVV1NpYVZPNGZQNGY4YlJ4Q095VHpBMlZ1bEZacWdOMEItYzRlT0NZaDIwMVhwNHYzLVJybVRTbHRVYlIybGc3OWRVQ09QdFJ0dlVFZ1plaE0?oc=5",
+          "source": "Yahoo Finance",
+          "snippet": "Cognizant (CTSH) Selects Oracle (ORCL) Fusion Cloud Recruiting to Scale Global Talent Acquisition&nbsp;&nbsp;Yahoo Finance",
+          "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT"
         }
       ],
       "scraped_at": "2026-12-16"
@@ -195,18 +195,18 @@
           "pub_date": "Thu, 12 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Social media KPIs: 31 metrics to track in 2026 - Hootsuite Blog",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92dGhtdnRxbFlLRWJYQTVZWVNwcmdlUkVINjYtN1VqRkpqa2FUVXJYYjlubHdUcEtlSEplcnZXOWlMbWRqTE1tU0NGaWZMX1ZQYlRxeUQtb3k?oc=5",
-          "source": "Hootsuite Blog",
-          "snippet": "Social media KPIs: 31 metrics to track in 2026&nbsp;&nbsp;Hootsuite Blog",
-          "pub_date": "Tue, 20 Oct 2026 07:00:00 GMT"
-        },
-        {
           "title": "How businesses use KPIs to measure AI\u2019s performance - TechTarget",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWUzREdhV2xaWWxBYnRHQ28zVncyQV9tck9mcVVNT09qeXZYaWczTk5sNmVzbkViMnZoc18yWGVCbExlbHFfOEs4amR3S3dZcGpxZUhUS2VkYlV6T1B4SHNMUncyUjJuT2Uyc3VkY1B2VEhWMGNnSVY5cGJoNXVLRG1Gbkt3b0t2ZGkwWnBoa00zUFZN?oc=5",
           "source": "TechTarget",
           "snippet": "How businesses use KPIs to measure AI\u2019s performance&nbsp;&nbsp;TechTarget",
           "pub_date": "Fri, 24 Apr 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Social media KPIs: 31 metrics to track in 2026 - Hootsuite Blog",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92dGhtdnRxbFlLRWJYQTVZWVNwcmdlUkVINjYtN1VqRkpqa2FUVXJYYjlubHdUcEtlSEplcnZXOWlMbWRqTE1tU0NGaWZMX1ZQYlRxeUQtb3k?oc=5",
+          "source": "Hootsuite Blog",
+          "snippet": "Social media KPIs: 31 metrics to track in 2026&nbsp;&nbsp;Hootsuite Blog",
+          "pub_date": "Tue, 20 Oct 2026 07:00:00 GMT"
         }
       ],
       "scraped_at": "2026-12-16"
@@ -217,13 +217,6 @@
       "sub": "AI in Business",
       "authors": "Hudson Shank & Jonathan Slain",
       "articles": [
-        {
-          "title": "Companies Got Workers to Use AI. Now They\u2019re Wondering Where the Return Is. - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw?oc=5",
-          "source": "WSJ",
-          "snippet": "Companies Got Workers to Use AI. Now They\u2019re Wondering Where the Return Is.&nbsp;&nbsp;WSJ",
-          "pub_date": "Mon, 14 Dec 2026 02:00:00 GMT"
-        },
         {
           "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains - Axios",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EeDYxMDZxUi1pODY5MWl1cFo3cFlXd21OdDBjMmNYQWFTd0V2bnl2c240dTBod0ZTT1RoYUczeHBtRGRrVGo2RUVvSFJjS0xUdXJBajVXZ3Y1aTgxaVNqRWFPM0hhX3NJcmxoVnhhZ3oyX1g1MWh6QjZKd2ZrNmc?oc=5",
@@ -237,6 +230,13 @@
           "source": "World Economic Forum",
           "snippet": "The AI productivity trap: Why speed doesn't equal ROI&nbsp;&nbsp;World Economic Forum",
           "pub_date": "Thu, 15 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "C.E.O.s Say the A.I. Rollout Is Going Well. Employees Feel Differently. - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWdVcmp6Vm8xaTlHbXhmRUp2bnU1Q2hlMUY1eG05ekVJSWFPRjRZWGcyODNDeUV4dW5IUndhM2NtWlJDSE1QSmhlekNNVUotb2NHRjBwRTc4dkR0Y3RNeUIwWlZNUk1hOTc2dEJYTEVUUlVhSXFmeUx1RlZWNjJ0ZmhINTRHcXZac0NtOUd2RE9oTUU1Rk9TLWJmSlpFTWxfaVlSdUhkZ2p3ZVB3LXhWSVZSS004ZkNzRlFWUzVjVQ?oc=5",
+          "source": "The New York Times",
+          "snippet": "C.E.O.s Say the A.I. Rollout Is Going Well. Employees Feel Differently.&nbsp;&nbsp;The New York Times",
+          "pub_date": "Mon, 26 Oct 2026 07:00:00 GMT"
         }
       ],
       "scraped_at": "2026-12-16"
